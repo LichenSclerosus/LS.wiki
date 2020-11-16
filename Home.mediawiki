@@ -16,5 +16,3 @@ The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ 
 ----
 === Editing this wiki ===
 You're welcome to edit these pages or add new pages.<br>(These pages use [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki] formatting.)
-=== Disclaimer ===
-All statements on this site are personal opinions, not intended as medical advice. Please discuss all treatments with your practitioner.
