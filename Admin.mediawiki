@@ -1,11 +1,12 @@
 This wiki was written by [https://groups.io/g/LichenSclerosis/search?q=posterid:4698640 Scott Summers]. 
 
 I'm an engineer researching to try to cure my condition.
-
-
+----
+===Sources===
 My understanding is based on:
 #Reading patient experiences on various sites.
 #Reading studies.
 #The partial success I've had so far.
- 
+----
+===Discussion===
 Please feel free to disagree on any point. I appreciate the different experiences and knowledge everyone has!
