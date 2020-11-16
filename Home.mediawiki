@@ -1,8 +1,8 @@
-<b>This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients.</b>
+<center><b>This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients.</b>
 
-Many LS patients report having received poor advice from practitioners. The information here is collected from both medical studies and patient success stories.
+The information here is collected from both medical studies and patient success stories.
 
-The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].
+The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].</center>
 ----
 === Treatment guide ===
 <b>1. Remove infectants:</b>
@@ -13,6 +13,3 @@ The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ 
 #Don't put corticosteroids like [[Clob]] on open wounds, as they impair wound-healing.
 <b>3. Remove white patches:</b>
 #Try various methods to eliminate the white patches.
-----
-=== Editing this wiki ===
-You're welcome to edit these pages or add new pages.<br>(These pages use [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki] formatting.)
