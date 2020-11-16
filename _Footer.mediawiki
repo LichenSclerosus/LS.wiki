@@ -1,8 +1,8 @@
 [https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Main Page].
 
-1. Contribute:<br>
+1. <b>Contribute</b>:<br>
 You can edit this wiki. ([https://www.mediawiki.org/wiki/Help:Formatting Formatting help].)<br>
 Or feel free to email the [[Admin|admin]].
 
-2. Disclaimer:<br>
+2. <b>Disclaimer</b>:<br>
 All statements on this site are personal opinions, not medical advice. Please discuss all treatments with your practitioner.
