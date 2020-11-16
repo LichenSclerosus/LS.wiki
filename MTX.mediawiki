@@ -1,5 +1,7 @@
-MTX (Methotrexate) is a systemic immunosuppressant.
+<b>MTX</b> (Methotrexate) is a systemic immunosuppressant.
 
+I'd try [[Anti-infectants]] before MTX, because if a microbial infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
+==Case study==
 This male patient's LS symptoms [https://www.lichensclerosusforum.com/post/methotrexate-10196954?pid=1309086116 went away] when he used MTX.
 
 <blockquote>I have been on the immune suppressant known as MTX since January. I am male around 200lbs and am taking 5mg once per week, with 1mg Folic Acid the other six days.
@@ -10,11 +12,10 @@ I wound up at a leading dermatologist after getting a plaque reaction. I thought
 
 Oh, the areas that look like scar tissue fade and go away too.</blockquote>
 ----
+==Other patient experiences==
 [https://groups.io/g/LichenSclerosis/search?d=0&ev=0&q=methotrexate&startdate=11%2F15%2F2020&enddate=11%2F15%2F2020 A search] on the LS group finds many patients have talked about MTX as well.
-
-For comparing doses, [https://groups.io/g/LichenSclerosis/message/146153?p=,,,20,0,0,0::Created,,methotrexate,20,2,0,58371554 this patient]'s doctor prescribed 20mg per week, which is 400% the 5mg per week dosage that cured the above patient's symptoms. (He hasn't posted again, so it's unknown if it was a permanent cure.)
-
-I'd try [[Anti-infectants]] before MTX, because if a microbial infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
+==Dosage==
+[https://groups.io/g/LichenSclerosis/message/146153?p=,,,20,0,0,0::Created,,methotrexate,20,2,0,58371554 This patient]'s doctor prescribed 20mg per week, which is 400% the 5mg per week dosage that cured the above patient's symptoms. (He hasn't posted again, so it's unknown if it was a permanent cure.)
 
 Source:
 https://groups.io/g/LichenSclerosis/message/154667?p=,,,20,0,0,0::Created,,posterid%3A4698640,20,2,0,77887158
