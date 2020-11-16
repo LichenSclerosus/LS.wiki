@@ -1,9 +1,9 @@
 === Sites for researching more on LS ===
-#[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus&sort=date PubMed]:<br> 
+1. [https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus&sort=date PubMed]:<br> 
 The latest medical studies can be searched here.<br>
 (Note that link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
 
-#[https://groups.io/g/LichenSclerosis/ Groups.io]: The best group for discussion and help.
+2. [https://groups.io/g/LichenSclerosis/ Groups.io]: The best group for discussion and help.
 
 ----
 === Other Sites ===
