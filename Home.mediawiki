@@ -4,13 +4,13 @@
 The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].</blockquote>
 ----
 == Treatment guide ==
-<b><u>1. Remove infectants:</b></u>
+<b>1. Remove infectants:</b>
 #Use an [[Anti-infectant]] topical, like cinnamon oil, tea tree oil, or [[Ozonated olive oil]] to eliminate any bacterial, fungal, or viral irritant.
 #Avoid using anti-inflammatories like [[Clob]] without doing this first, as they will reduce the skin's immune/inflammatory defenses against infectants.
-<b><u>2. Put the inflammation into remission:</b></u>
+<b>2. Put the inflammation into remission:</b>
 #Alternate [[Clob]] and [[Protopic]] to stop the inflammation (and the spread of white patches).
 #Don't put corticosteroids like [[Clob]] on open wounds, as they [[Clob#Impede Tissue Repair|impede tissue repair]].
-<b><u>3. Remove white patches:</b></b></u>
+<b>3. Remove white patches:</b>
 #Some patients are able to heal white patches by:
 ##The above regime (an [[Anti-infectant]] stage, then an [[Anti-inflammation]] stage).
 ##[[Scar-zone]]
