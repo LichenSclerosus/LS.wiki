@@ -1,0 +1,1 @@
+Clob ([https://en.wikipedia.org/wiki/Clobetasol_propionate Clobetasol])
