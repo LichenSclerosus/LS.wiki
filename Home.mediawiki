@@ -1,8 +1,8 @@
-<center><b>This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients.</b>
+<center><b>This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients.</b></center>
 
 The information here is collected from both medical studies and patient success stories.
 
-The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].</center>
+The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].
 ----
 === Treatment guide ===
 <b>1. Remove infectants:</b>
