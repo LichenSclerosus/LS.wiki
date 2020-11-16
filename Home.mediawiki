@@ -1,5 +1,20 @@
-This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] is a guide for patients and medical practitioners.
+This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients and medical practitioners.
 
-The information here is collected from medical studies and patient success stories.
+The information here is collected from both medical studies and patient success stories.
 
-The best group for discussion is at [https://groups.io/g/LichenSclerosis/ Groups.io].
+The best group for discussion of LS is at [https://groups.io/g/LichenSclerosis/ Groups.io].
+----
+=== Treatment guide ===
+<b>1. Remove infectants:</b>
+#Use an anti-infectant topical, like cinnamon oil, tea tree oil, or ozonated olive oil to eliminate any bacterial, fungal, or viral irritant.
+#Don't use anti-inflammatories like clob without doing this first, as they will reduce your skin's defenses against infectants.
+<b>2. Put the inflammation into remission:</b>
+#Alternate clob and tacrolimus to stop the inflammation (and the spread of white patches).
+#Don't put corticosteroids like clob on open wounds, as they impair wound-healing.
+<b>3. Remove white patches:</b>
+#Try various methods to eliminate the white patches.
+
+=== Editing this wiki ===
+You're welcome to edit these pages or add new pages.<br>(These pages use [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki] formatting.)
+=== Disclaimer ===
+All statements on this site are personal opinions, not intended as medical advice. Please discuss all treatments with your practitioner.
