@@ -1,13 +1,16 @@
-=== Sites for researching more on LS ===
+=== Top sites for researching LS ===
 1. [https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus&sort=date PubMed]:<br> 
 The latest medical studies can be searched here.<br>
 (Note that link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
 
 2. [https://groups.io/g/LichenSclerosis/ Groups.io]: The best group for discussion and help.
-
 ----
-=== Other Sites ===
+=== More LS Sites ===
 #[https://www.wikigenes.org/e/mesh/e/14317.html WikiGenes]
 #[https://www.earthclinic.com/cures/lichen-sclerosus.html Earth Clinic]
 #[https://abchomeopathy.com/forum2.php/226165/ ABC Homeopathy]
 #[https://www.lichensclerosusforum.com/ Forum at Perrin Naturals]
+----
+=== General medical sites ===
+#[https://www.healthline.com/ Healthline] has study-backed advice on many medical topics.
+#[https://draxe.com/ DrAxe.com] has study-backed advice on many essential oils.
