@@ -1,1 +1,4 @@
-Protopic (Tacrolimus)
+<b>[https://en.wikipedia.org/wiki/Tacrolimus Protopic (Tacrolimus)]</b> is a topical to suppress the immune / inflammation response in tissue.
+
+Male Patient case:
+<blockquote>I got this [[Protopic]] cream, and after 2 months (still in treatment) it has worked brilliantly. After only 1 week or so, I could have sex without any scarring or pain at all. It was still just as white, but somehow it <b>got more elastic fast</b>. And now 2+ months in, the whiteness has disappeared by 50% in color, although not in size. It's getting pink and healthy again. ([https://abchomeopathy.com/forum2.php/226165/16 Source].)</blockquote>
