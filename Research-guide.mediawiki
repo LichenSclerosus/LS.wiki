@@ -3,7 +3,8 @@
 The latest medical studies can be searched here.<br>
 (Note that link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
 
-2. [https://groups.io/g/LichenSclerosis/ Groups.io]: The best group for discussion and help.
+2. [https://groups.io/g/LichenSclerosis/ Lichen Sclerosis at Groups.io]:<br>
+The best group for discussion and help.
 ----
 === More LS Sites ===
 #[https://www.wikigenes.org/e/mesh/e/14317.html WikiGenes]
