@@ -1,6 +1,6 @@
 <b>Methotrexate (MTX)</b> is a systemic immunosuppressant.
 
-I'd try [[Anti-infectants]] before MTX, because if an infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
+I'd try [[anti-infectants]] before MTX, because if an infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
 ==Case study==
 This male patient's LS symptoms went away when he used MTX.
 
