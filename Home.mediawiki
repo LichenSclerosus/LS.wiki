@@ -11,6 +11,7 @@ The best group for discussion is the [https://groups.io/g/LichenSclerosis/ Liche
 <b>2. Put the inflammation into remission:</b>
 #Alternate [[Clob]] and [[Protopic]] to stop the inflammation (and the spread of white patches).
 #Don't put corticosteroids like [[Clob]] on open wounds, as they [[Clob#Impede Tissue Repair|impede tissue repair]].
+#[[Hormonal treatments]] help many patients.
 ----
 <b>3. Remove white patches:</b>
 #Some patients are able to heal white patches by:
@@ -18,7 +19,7 @@ The best group for discussion is the [https://groups.io/g/LichenSclerosis/ Liche
 ##[[Scar Zone]]
 ##[[Skin peels]]
 #Patients find it can take many months for white patches to fade.
-#If all else fails, [[MTX]], [[PRP]], and [[Stem cell therapy]] are reported by many patients to be highly effective. (Multiple treatments might be needed.)
+#If all else fails, [[MTX]], [[PRP]], and [[Stem cell therapy]] are reported by many patients to have positive effects. (Multiple treatments might be needed, and not all patients respond.)
 ----
 ==LS in males==
 For male patients with [[phimosis]], alternatives to circumcision are available.
