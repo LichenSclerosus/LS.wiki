@@ -11,3 +11,5 @@ Patient case:
 My miracle was Lisepten
 My miracle also.
 https://groups.io/g/LichenSclerosis/message/149356
+
+https://groups.io/g/LichenSclerosis/search?q=Lisepten+OR+Liseptin
