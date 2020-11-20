@@ -1,8 +1,8 @@
 <b>Methotrexate (MTX)</b> is a systemic immunosuppressant.
 
-It can have many [https://www.webmd.com/drugs/2/drug-3441/methotrexate-anti-rheumatic-oral/details/list-sideeffects side effects]. This list doesn't discuss dosage or duration of treatment, which leaves open the possibility lower dosages and/or shorter duration could improve symptoms while minimizing risks of side effects.
+MTX can have many [https://www.webmd.com/drugs/2/drug-3441/methotrexate-anti-rheumatic-oral/details/list-sideeffects side effects]. That list doesn't discuss dosage or duration of treatment, which leaves unknown whether lower dosages and/or shorter duration could improve LS symptoms while minimizing risks of side effects.
 
-I'd try [[anti-infectants]] before MTX, because if an infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
+Trying multiple [[anti-infectant]] topicals would be advised before MTX, because if an infection is playing a role, using MTX to suppress the immune system could temporarily remove the symptoms, but allow that infection to grow.
 ==Patient experiences==
 <b>Patient experience 1</b>
 This male patient's LS symptoms went away when he used MTX.
