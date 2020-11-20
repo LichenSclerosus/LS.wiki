@@ -1,4 +1,4 @@
-=== Top sites for researching LS ===
+=== Sites for researching LS ===
 1. [https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus&sort=date PubMed]:<br> 
 The latest medical studies can be searched here.<br>
 (Note that link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
@@ -6,7 +6,6 @@ The latest medical studies can be searched here.<br>
 2. [https://groups.io/g/LichenSclerosis/ Lichen Sclerosis forum] at Groups.io:<br>
 The best group for discussion and help.
 ----
-=== More LS Sites ===
 #[https://www.earthclinic.com/cures/lichen-sclerosus.html Earth Clinic]
 #[https://abchomeopathy.com/forum2.php/226165/ ABC Homeopathy]
 #[https://www.lichensclerosusforum.com/ Forum at Perrin Naturals]
@@ -17,5 +16,5 @@ The best group for discussion and help.
 #[https://draxe.com/ DrAxe.com] has study-backed advice on many essential oils.
 ----
 === Knowledge management programs ===
-For PCs, [http://www.davidrm.com/ The Journal] is the program recommended by the [[admin]] ($65).
-For users who need Mac, iOS, or Android, [http://www.evernote.com/ EverNote] is a good knowledge management program (free).
+#<b>PCs:</b> [http://www.davidrm.com/ The Journal] is the program recommended by the [[admin]] ($65).
+#<b>Mac, iOS, Android:</b> [http://www.evernote.com/ EverNote] is a good knowledge management program (free).
