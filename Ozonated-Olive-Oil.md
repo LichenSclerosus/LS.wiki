@@ -1,6 +1,6 @@
 <b>Ozonated Olive Oil (OOO)</b>.
 
-[[Anti-infectant]].
+[[Ozonated olive oil]] is an effective [[anti-infectant]] against "bacteria, viruses, fungi, yeast and protozoa."([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3312702/ Study].)
 
 Antioxidant.
 
