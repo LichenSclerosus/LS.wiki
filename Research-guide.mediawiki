@@ -17,5 +17,4 @@ The best group for discussion and help.
 #[https://draxe.com/ DrAxe.com] has study-backed advice on many essential oils.
 ----
 === Knowledge management programs ===
-#<b>PCs:</b> [http://www.davidrm.com/ The Journal] is the program recommended by the [[admin]] ($65).
-#<b>Mac, iOS, Android:</b> [http://www.evernote.com/ EverNote] is a good knowledge management program (free).
+#[http://www.evernote.com/ EverNote] is a good, free knowledge management program for organizing notes.
