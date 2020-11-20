@@ -1,4 +1,6 @@
-Anti-infectant.
+<b>Ozonated Olive Oil (OOO)</b>.
+
+[[Anti-infectant]].
 
 Antioxidant.
 
@@ -8,6 +10,6 @@ Apply thin layer.
 
 2x per day.
 
-Study.
+BXO study.
 
 Dr. Shallenberger.
