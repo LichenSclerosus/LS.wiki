@@ -19,7 +19,10 @@ The best group for discussion is the [https://groups.io/g/LichenSclerosis/ Liche
 ##[[Scar Zone]]
 ##[[Skin peels]]
 #Patients find it can take many months for white patches to fade.
-#If all else fails, [[MTX]], [[PRP]], and [[Stem cell therapy]] are reported by many patients to have positive effects. (Multiple treatments might be needed, and not all patients respond.)
+==Additional treatments==
+If patients don't respond to the above treatments, these can be tried as well.
+#[[MTX]] or [[Phototherapy]].
+#[[PRP]] or [[Stem cell therapy]] are reported by many patients to have positive effects, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
 ----
 ==More info==
 #For male patients with [[phimosis]], alternatives to circumcision are available.
