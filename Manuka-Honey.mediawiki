@@ -1,6 +1,6 @@
 <b>Manuka Honey</b> is honey from bees that pollinate the Manuka bush in New Zealand, which gives the honey a higher concentration of the medically useful component MGO (methylglyoxal).
 ----
-[https://www.healthline.com/health/manuka-honey Healthline] on Manuka Honey:<br>
+[https://www.healthline.com/health/manuka-honey Healthline] on Manuka Honey:<br><br>
 <blockquote>
 Unlike most alternative treatments, there’s scientific evidence to support the healing benefits of Manuka honey. These benefits include:<br><br>
 
@@ -28,5 +28,5 @@ You may also be able to use Manuka honey to soothe eczema (an itchy skin inflamm
 <b>Wound care</b>
 You may be able to treat minor scrapes and cuts with Manuka honey.<br><br>
 
-Some researchers are also questioning whether Manuka honey slows the healing of chronic wounds in people with diabetes. This is because when used alone MGO is toxic to living cells. There are [http://www.woundsresearch.com/article/honey-biologic-wound-dressing numerous reports] of successful chronic wound treatment with Manuka honey, however. But more research is needed.
+Some researchers are also questioning whether Manuka honey slows the healing of chronic wounds in people with diabetes. This is because when used alone (as an isolated chemical) MGO is toxic to living cells. There are [http://www.woundsresearch.com/article/honey-biologic-wound-dressing numerous reports] of successful chronic wound treatment with Manuka honey, however. But more research is needed.
 </blockquote>
