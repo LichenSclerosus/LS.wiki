@@ -25,6 +25,7 @@ If patients don't respond to the above treatments, these can be tried as well.
 #[[PRP]] or [[Stem cell therapy]] are reported by many patients to have positive effects, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
 ----
 ==More info==
-#Guide for [[Female patients]].
-#Guide for [[Male patients]].
-#Guide for patients with [[Anal LS]].
+See also guides for:
+#[[Female patients]].
+#[[Male patients]].
+#Patients with [[Anal LS]].
