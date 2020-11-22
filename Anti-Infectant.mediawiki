@@ -4,8 +4,7 @@
 Different anti-infectants operate through different biological pathways. Some infectant species are vulnerable to some pathways, but not vulnerable to others. Patients will need to trial multiple anti-infectants to attain high confidence no infections are present.
 ----
 =="Putting gasoline on a fire."==
-<b>Immune/inflammation suppression:</b><br>
-If an unknown infection is playing a role in a patient's LS, using anti-inflammatories to suppress immune/inflammation response could temporarily remove the symptoms, but allow the infection to grow.
+If an unknown infection is playing a role in a patient's LS, using anti-inflammatories to suppress the immune/inflammation response can temporarily remove the symptoms, but allow the infection to grow.
 
 Patient case:
 <blockquote>My gynecologist prescribed Clotrimazole (an anti-[[fungi|fungal]]) for the itch, and stopped the [[Clob]] entirely. After a week on the Clotrimazole, she switched me to a Clotrimazole & Betamethasone (a corticosteroid anti-inflammatory) mixture cream, which I am still using.<br><br>
