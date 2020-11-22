@@ -1,4 +1,4 @@
-<b>Anti-infectant</b> treatments include anti-bacterial, anti-[[Fungi|fungal]], anti-viral, and anti-parasitic treatments.
+<b>Anti-infectants</b> include treatments that fight bacteria, [[fungi]], viruses, and parasites.
 ----
 <b>Infectant vulnerabilities:</b><br>
 Different anti-infectants operate through different biological pathways. Some infectant species are vulnerable to some pathways, but not vulnerable to others. Patients will need to trial multiple anti-infectants to attain high confidence no infections are present.
