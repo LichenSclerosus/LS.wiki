@@ -1,5 +1,5 @@
 ----
-([https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki home].)
+[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki].
 
 1. <b>Contribute</b>:<br>
 To edit this wiki, sign in. ([https://www.mediawiki.org/wiki/Help:Formatting Formatting help].)<br>
