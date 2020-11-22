@@ -25,4 +25,5 @@ If patients don't respond to the above treatments, these can be tried as well.
 #[[PRP]] or [[Stem cell therapy]] are reported by many patients to have positive effects, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
 ----
 ==More info==
-#For male patients with [[phimosis]], alternatives to circumcision are available.
+#Guide for [[Female patients]].
+#Guide for [[Male patients]].
