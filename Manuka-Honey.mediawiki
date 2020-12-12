@@ -1,11 +1,8 @@
-<b>Manuka Honey</b> is [[anti-infectant]], and aids [[tissue repair]].
+<b>Manuka Honey</b> is found in studies to be [[anti-infectant]], and to aid [[tissue repair]].
 
 <b>Origin:</b><br>
 Manuka honey is from bees that pollinate the Manuka bush in New Zealand, which gives the honey a higher concentration of MGO (methylglyoxal), a medically useful component.
-
-<b>[[Anti-infectant]] qualities:</b><br>
-Manuka Honey has strong anti-bacterial and anti-viral effects (see below). It's effective against some [[fungi]] species, but is of limited effectiveness against others. ([https://www.nature.com/articles/s41598-019-54679-w Study].)
-
+----
 <b>Tissue repair</b><br>
 <blockquote>
 As with other honeys, Manuka honey can help heal wounds. All forms of honey are acidic and have a pH between 3.2 and 4.5. The acidic properties of honey have been shown to promote healing.<br><br>
@@ -14,12 +11,9 @@ The acidity also blocks enzymes that break down the proteins and peptides the bo
 
 Honey is low in moisture and draws fluid from a wound. This helps remove waste and speed along the healing process.
 ----
-[https://www.healthline.com/health/manuka-honey Healthline] on Manuka Honey:<br><br>
+<b>Anti-infectant:</b><br>
+Manuka Honey is an effective [[anti-infectant]], with strong anti-bacterial and anti-viral effects.
 <blockquote>
-Unlike most alternative treatments, there’s scientific evidence to support the healing benefits of Manuka honey. These benefits include:<br><br>
-
-----
-<b>Anti-infectant properties:</b><br>
 All kinds of honey have been used as natural antibiotics throughout the centuries. In recent years, researchers have discovered that honey’s power to kill germs comes from hydrogen peroxide produced with the help of a bee enzyme. [...]<br><br>
 
 Honey also draws water out of the cells of invading bacteria... killing them off. [...]
@@ -28,7 +22,14 @@ Manuka honey takes this a step further by attacking germs with a substance calle
 
 The more MGO there is in the honey, the more antiviral and antibacterial properties it has.<br><br>
 
-To get the most benefit, use a Manuka honey with a [https://www.healthline.com/health/manuka-honey#use high UMF]. (At least 10. The best have 16). 
+To get the most benefit, use a Manuka honey with a [https://www.healthline.com/health/manuka-honey#use high UMF]. (At least 10. The best have 16). ([https://www.healthline.com/health/manuka-honey Healthline].)<blockquote>
+
+It's effective against some [[fungi|fungal]] species, but is of limited effectiveness against others. ([https://www.nature.com/articles/s41598-019-54679-w Study].)
+
+----
+[https://www.healthline.com/health/manuka-honey Healthline] on Manuka Honey:<br><br>
+<blockquote>
+Unlike most alternative treatments, there’s scientific evidence to support the healing benefits of Manuka honey. These benefits include:<br><br>
 ----
 <b>Skin care:</b><br>
 Manuka honey may be able to reduce inflammation and irritation associated with acne.<br><br>
