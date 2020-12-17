@@ -1,13 +1,6 @@
 <b>Circumcision</b> procedures can remove all of the foreskin, or only part of it (to allow retraction).
 
 ----
-<b>Not always effective:</b><br>
-Some clinics don't advise circumcision to treat LS, as they find it can come back anyway.
-<blockquote>
-Recent long-term data suggest that circumcision for lichen sclerosus limited to the prepuce (foreskin) may not be curative as was once thought."<br> 
-(<i>[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4755391/ Recent advances in understanding urethral lichen sclerosus]</i>, 2016.)
-</blockquote>
-----
 <b>Loss of sensitivity:</b><br>
 Some men who are circumcised as adults regret having a circumcision, finding there to be a loss of sensitivity.
 <blockquote>
@@ -20,10 +13,12 @@ The benefit of removing the foreskin is to "remove the urine exposed warm, moist
 
 [https://en.wikipedia.org/wiki/Phimosis Phimosis] refers to tightening of the foreskin. The tight part of the foreskin is called the <b>phimotic band</b>.
 ----
-<b>Frenulum:</b><br>
-The <b>[https://en.wikipedia.org/wiki/Frenulum_of_prepuce_of_penis frenulum]</b> can be particularly vulnerable to atrophying from LS. Protecting the frenulum with [[anti inflammatory|anti-inflammatories]] might therefore be a top priority of treatment.<br><br>
-
-A tight frenulum adds to the difficulty of retracting the foreskin (combined with tightness of the phimotic band). In those cases, a [https://en.wikipedia.org/wiki/Frenulectomy_of_the_penis frenulectomy] can remove the frenulum, but leave the rest of the foreskin intact.
+<b>Not always effective:</b><br>
+Some clinics don't advise circumcision to treat LS, as they find it can come back anyway.
+<blockquote>
+Recent long-term data suggest that circumcision for lichen sclerosus limited to the prepuce (foreskin) may not be curative as was once thought."<br> 
+(<i>[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4755391/ Recent advances in understanding urethral lichen sclerosus]</i>, 2016.)
+</blockquote>
 ----
 <b>Restoring elasticity with topicals:</b><br>
 Some patients are able to restore elasticity by using strong anti-inflammatories. (This might be especially likely for patients for whom reduction of elasticity was recent.)
@@ -40,3 +35,8 @@ The rings used to stretch ear piercings, called stretching plugs or flesh tunnel
 #Applying a lubricant, such as an oily topical or olive oil from the kitchen, to the phimotic band will help the ring fit in place. 
 #The double flares are needed to keep it in place.
 #Steel is better than flexible silicone, which wouldn't be strong enough.
+----
+<b>Frenulum:</b><br>
+The <b>[https://en.wikipedia.org/wiki/Frenulum_of_prepuce_of_penis frenulum]</b> can be particularly vulnerable to atrophying from LS. Protecting the frenulum with [[anti inflammatory|anti-inflammatories]] might therefore be a top priority of treatment.<br><br>
+
+A tight frenulum adds to the difficulty of retracting the foreskin (combined with tightness of the phimotic band). In those cases, a [https://en.wikipedia.org/wiki/Frenulectomy_of_the_penis frenulectomy] can remove the frenulum, but leave the rest of the foreskin intact.
