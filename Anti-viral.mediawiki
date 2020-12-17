@@ -4,7 +4,7 @@
 </blockquote>
 
 ----
-<b>Neosporin</b> has been found to have anti-viral effects.
+<b>Neosporin</b> has been found to have anti-viral effects, despite being intended as an anti-bacterial. (The below study was on neomycin, which is one of the 3 ingredients of neosporin, along with bacitracin and polymyxin. ([https://www.webmd.com/drugs/2/drug-3744/neosporin-neo-bac-polym-topical/details Source].))
 <blockquote>One antibiotic, neomycin, which decreased the herpes virus and symptoms in infected mice. They studied gene expression in the treated mice and observed greater expression of genes that are stimulated by interferons — proteins that block viral replication. Through further investigation, they determined that neomycin triggered a receptor in the mouse immune cells that responded to the antibiotic as if it was a viral infection.<br><br>
 
 The researchers also confirmed neomycin’s antiviral effect in mice infected with the flu and Zika viruses.<br>
