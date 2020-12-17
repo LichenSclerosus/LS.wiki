@@ -1,36 +1,39 @@
-<b>circumcision</b> procedures can remove all of the foreskin, or only part of it (to allow retraction).
-
+<b>Circumcision</b> procedures can remove all of the foreskin, or only part of it (to allow retraction).
+----
+<b>Not always effective:</b><br>
 Some clinics don't advise circumcision to treat LS, as they find it can come back anyway.
 <blockquote>
 Recent long-term data suggest that circumcision for lichen sclerosus limited to the prepuce (foreskin) may not be curative as was once thought."<br> 
 ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4755391/ Recent advances in understanding urethral lichen sclerosus], 2016.)
 </blockquote>
-
-Urologists and dermatologists often advise male LS patients to get a circumcision. But some men regret having a circumcision due to loss of sensitivity.
+----
+<b>Loss of sensitivity:</b><br>
+Some men who are circumcised as adults regret having a circumcision, finding there to be a loss of sensitivity.
 <blockquote>
 These exquisitely sensitive parts of my anatomy and their functions were never explained... The “eyes and ears” of my system of sexual perception are gone. I can still have sex and I can still conceive a child, but most of the fun and much of the frequency are gone." ([https://circumcision.org/confessions-of-a-circumcised-man/ Source].)
 </blockquote>
-
+A partial circumcision that removes only enough foreskin to allow retraction will minimize sensitivity-loss.
+----
+<b>More info:</b><br>
 The benefit of removing the foreskin is to "remove the urine exposed warm, moist environment provided by the foreskin aiding the development of BXO."([https://www.urologynews.uk.com/features/synopsis/post/balanitis-xerotica-obliterans Urologist summary].)
 
 <b>[https://en.wikipedia.org/wiki/Phimosis Phimosis]</b> refers to tightening of the foreskin. The tight part of the foreskin is called the <b>phimotic band</b>.
-
 ----
-<b>Restoring elasticity with topicals</b><br>
-Some patients are able to restore elasticity by using strong anti-inflammatories:
+<b>Frenulum:</b><br>
+The <b>[https://en.wikipedia.org/wiki/Frenulum_of_prepuce_of_penis frenulum]</b> can be particularly vulnerable to atrophying from LS. Protecting the frenulum with [[anti-inflammatories]] might therefore be a top priority of treatment. A tight frenulum adds to the difficulty of retracting the foreskin (combined with tightness of the phimotic band). In those cases, a [https://en.wikipedia.org/wiki/Frenulectomy_of_the_penis frenulectomy] can remove the frenulum, but leave the rest of the foreskin intact.
+----
+<b>Restoring elasticity with topicals:</b><br>
+Some patients are able to restore elasticity by using strong anti-inflammatories. (This might be especially likely for patients for whom reduction of elasticity was recent.)
+
+Patient case:
 <blockquote>I got this [[Protopic]] cream, and after 2 months (still in treatment) it has worked brilliantly. After only 1 week or so, I could have sex without any scarring or pain at all. It was still just as white, but somehow it <b>got more elastic fast</b>. And now 2+ months in, the whiteness has disappeared by 50% in color, although not in size. It's getting pink and healthy again. ([https://abchomeopathy.com/forum2.php/226165/16 Source].)</blockquote>
-
 ----
-<b>Frenulum</b><br>
-...
-
-----
-<b>Stretching rings</b><br>
+<b>Stretching rings:</b><br>
 The rings used to stretch ear piercings, called stretching plugs or flesh tunnels, can be used to stretch the foreskin.
 
 [https://www.amazon.com/BIG-GAUGES-Surgical-Anodized-Stretcher/dp/B07FPJP65C/ Example on Amazon].
 
-#Start with a small ring, and expand to larger diameters.
-#Applying a lubricant, such as an oily topical or olive oil from the kitchen, to the phimotic band will help it fit in place. 
+#Start with a small ring, and expand to larger diameters as it becomes easier to insert.
+#Applying a lubricant, such as an oily topical or olive oil from the kitchen, to the phimotic band will help the ring fit in place. 
 #The double flares are needed to keep it in place.
-#Steel is better than silicone, which wouldn't be strong enough.
+#Steel is better than flexible silicone, which wouldn't be strong enough.
