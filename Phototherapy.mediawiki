@@ -1,6 +1,6 @@
 <b>[https://en.wikipedia.org/wiki/Phototherapy Phototherapy]</b> uses specific light wavelengths to treat skin conditions.
 
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular[https://pubmed.ncbi.nlm.nih.gov/31299392/ ^] sub-type of phototherapy that uses photosensitizing chemicals and molecular oxygen to kill cells. PDT is [[anti-infectant]] against bacteria, [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular([https://pubmed.ncbi.nlm.nih.gov/31299392/ 1]) sub-type of phototherapy that uses photosensitizing chemicals and molecular oxygen to kill cells. PDT is [[anti-infectant]] against bacteria, [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
 
 It is recognized as a treatment strategy that is both minimally invasive and minimally toxic.
 
