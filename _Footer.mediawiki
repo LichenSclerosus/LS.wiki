@@ -2,7 +2,7 @@
 [https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki].
 
 1. <b>Contribute</b>:<br>
-To edit this wiki, sign in. ([https://www.mediawiki.org/wiki/Help:Formatting Formatting help].)<br>
+You can help expand this wiki. ([https://www.mediawiki.org/wiki/Help:Formatting Formatting help].)<br>
 Or feel free to contact the [[Admin|admin]].
 
 2. <b>Disclaimer</b>:<br>
