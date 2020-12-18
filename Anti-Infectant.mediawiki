@@ -2,8 +2,6 @@
 
 This patient case found the bacteria Doderlein lactobacilosis via a sample of vaginal fluid, and was treated with antibiotics.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819327/ 2017]
 
-<b>Infectant vulnerabilities:</b><br>
-Different anti-infectants operate through different biological pathways. Some infectant species are vulnerable to some pathways, but not vulnerable to others. Patients will need to trial multiple anti-infectants to attain high confidence no infections are present.
 ----
 =="Putting gasoline on a fire."==
 If an unknown infection is playing a role in a patient's LS, using [[anti infectant|anti-inflammatories]] to suppress the immune/inflammation response can temporarily ease symptoms, but allow the infection to grow.
@@ -16,7 +14,7 @@ The splits and the irritation have gone away and the lab results found that <b>I
 ----
 ==List of anti-infectants==
 Common household products:
-#Soap and warm water. (But patients who are experiencing itching report soap irritates the skin.)
+#Soap and warm water. (But patients who are experiencing itching often report soap irritates the skin.)
 #Neosporin (anti-bacterial and [[anti-viral]])
 Specialized products:
 #[[Intensive Antifungal]]
