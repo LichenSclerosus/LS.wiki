@@ -13,6 +13,7 @@ PDT may be a promising, effective, and safe method for the treatment of LS regar
 PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
 (Source: <i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of photodynamic treatment of lichen sclerosus?] (Not significantly.)</i>, 2020.)
 </blockquote>
+They used a "PhotoDyn 501," a term which a Google search only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
 ----
 This study describes successful curing of [[body LS]] with either UV-A1 or UV-B phototherapy.
 <blockquote>
