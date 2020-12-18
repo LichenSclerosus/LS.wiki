@@ -30,4 +30,5 @@ If patients don't respond to the above treatments, these can be tried as well.
 Guides for:
 #[[Female patients]].
 #[[Male patients]].
-#Patients with [[Anal LS]].
+#[[Anal LS]].
+#[[Body LS]] (on the rest of the body).
