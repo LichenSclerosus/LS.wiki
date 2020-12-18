@@ -1,5 +1,7 @@
 <b>Viruses</b> might be playing a role in some patients' LS.
-<blockquote>A viral aetiology has also been proposed as human papilloma virus was found in 50% of paediatric preputial tissue affected by LS by polymerase chain reaction."<br>
+
+<blockquote>
+A viral aetiology has also been proposed as human papilloma virus was found in 50% of paediatric preputial tissue affected by LS.<br>
 (<i>[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4755391/ Recent advances in understanding urethral lichen sclerosus]</i>, 2016.)
 </blockquote>
 
@@ -14,4 +16,4 @@ The researchers also confirmed neomycin’s antiviral effect in mice infected wi
 ----
 A more conventional topical anti-viral: Acyclovir.<br><br>
 
-[[Essential oils]] that have been claimed to be anti-viral: cinnamon, oregano, peppermint.
+[[Essential oils]] that have been claimed to be anti-viral: [[cinnamon]], oregano, peppermint.
