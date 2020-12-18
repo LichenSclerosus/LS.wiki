@@ -1,7 +1,7 @@
 <b>This Wiki on [https://en.wikipedia.org/wiki/Lichen_sclerosus Lichen Sclerosus] (LS) is a guide for patients.</b>
 #<b>Group:</b> The best group for discussion is the [https://groups.io/g/LichenSclerosis/ Lichen Sclerosis forum] at Groups.io.
 #<b>Methods:</b> The information here is collected from medical studies and patient success reports.
-----
+█████████████████████████████████████████████████████████████
 == Treatment guide ==
 <b>1. Remove infectants:</b>
 #Use [[anti-infectant]] topicals to eliminate any bacterial, fungal, or viral irritant.
@@ -19,13 +19,14 @@
 ##[[Scar Zone]]
 ##[[Skin peels]]
 #Patients find it can take many months for white patches to fade.
+█████████████████████████████████████████████████████████████
 ==Additional treatments==
 [[Diet|Dietary]] changes help many patients as well.
 
 If patients don't respond to the above treatments, these can be tried as well.
 #[[MTX]] or [[Phototherapy]].
 #[[PRP]] or [[Stem cell therapy]] are reported by many patients to have positive effects, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
-----
+█████████████████████████████████████████████████████████████
 ==More info==
 Guides for:
 #[[Female patients]].
