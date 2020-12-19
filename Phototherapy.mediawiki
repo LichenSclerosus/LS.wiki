@@ -12,7 +12,7 @@ PDT is recognized as a treatment strategy that is both minimally invasive and mi
 <b>1. Phototherapy successfully put LS into remission for 3 months.</b><br>
 The treatment was then repeated as necessary.
 <blockquote>
-73 patients with LS were included in the study... PDT may be a promising, effective, and safe method for the treatment of LS regardless of HPV infection...<br><br>
+73 patients with LS were included in the study...<br><br>
 PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
 (<i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of photodynamic treatment of lichen sclerosus?] (Not significantly.)</i>, 2020.)
 </blockquote>
