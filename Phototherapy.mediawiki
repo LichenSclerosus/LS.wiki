@@ -9,21 +9,30 @@ Photodynamic therapy lessens the need for surgery and scarring.
 Studies on PDT for LS frequently use 5-aminolevulinic acid (5-ALA) gel as the photosensitizing chemical.[https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 ^]
 █████████████████████████████████████████████████████████████
 ==Studies==
-This study found phototherapy successfully put LS into remission for 3 months. The treatment was then repeated as necessary.
+<b>1. Phototherapy successfully put LS into remission for 3 months.</b><br>
+The treatment was then repeated as necessary.
 <blockquote>
-PDT may be a promising, effective, and safe method for the treatment of LS regardless of HPV infection...<br><br>
-PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
+PDT may be a promising, effective, and safe method for the treatment of LS regardless of HPV infection...<br>
+PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br>
 (Source: <i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of photodynamic treatment of lichen sclerosus?] (Not significantly.)</i>, 2020.)
 </blockquote>
 They used a "PhotoDyn 501," a term which a Google search only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
 ----
-This study describes successful curing of [[body LS]] with either UV-A1 or UV-B phototherapy.
+<b>2. PDT reduced symptoms more than Clob.</b><br>
+One month after treatment ended, only a small ratio of PDT patients' LS relapsed, but all the Clob patients' LS relapsed.
+<blockquote>
+(Source: <i>[https://pubmed.ncbi.nlm.nih.gov/26775671/ Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.)
+</blockquote>
+----
+<b>3. Body LS successfully treated.</b><br>
+Previous work has demonstrated successful treatment of [[body LS]] using UV-A1, and this study successfully treated a patient using UV-B.
 <blockquote>
 In 2002, Kreuter et al described 10 patients who were successfully treated for extragenital LS with UV-A1 phototherapy. Since a UV-A1 source was not available to us, we initiated thrice-weekly therapy with narrowband UV-B (NBUV-B). This regimen resulted in almost complete resolution of pruritus (itching) after only 3 phototherapy sessions. Therefore, the patient discontinued all topical therapy. The plaques stopped expanding, and after 1 month they were less discolored and significantly less indurated. Within 3 months, the abdominal plaques had nearly cleared.<br>
 ([https://jamanetwork.com/journals/jamadermatology/fullarticle/410360 Source].)
 </blockquote>
 ----
-Most research on PDT for LS uses red light, but this study found green light (a different UVB wavelength) also improved symptoms, but with less pain during illumination.[https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 2017]
+<b>4. Green light causes less pain than red light.</b><br>
+Most research on PDT for LS uses red light, but this study found green light (a different UVB wavelength) also improved symptoms, but with less pain during the illumination (e.g. 10 minutes).([https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 2017]) The study concludes further research can determine whether red or green better improves symptoms.
 █████████████████████████████████████████████████████████████
 ==Patient cases==
 This patient's condition didn't respond to [[PRP]] and [[Stem cell therapy]],([https://groups.io/g/LichenSclerosis/message/153418 1]) but she believes phototherapy is helping.([https://groups.io/g/LichenSclerosis/message/154081?p=,,,20,0,0,0::Created,,UVB,20,2,0,74192865 2]) "I would try UVB narrowband light. You can buy a small unit quite cheaply."([https://groups.io/g/LichenSclerosis/message/153608?p=,,,20,0,0,0::Created,,UVB,20,2,0,69611846 3])
