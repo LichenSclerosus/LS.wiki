@@ -1,15 +1,12 @@
 <b>[https://en.wikipedia.org/wiki/Phototherapy Phototherapy]</b> uses specific light wavelengths to treat skin conditions.
 
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular([https://pubmed.ncbi.nlm.nih.gov/31299392/ 1]) sub-type of phototherapy that uses photosensitizing chemicals and molecular oxygen to kill cells. PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular([https://pubmed.ncbi.nlm.nih.gov/31299392/ ^]) sub-type of phototherapy that uses photosensitizing chemicals to kill cells. 
 
-Research has found PDT to be more effective than [[clob]]. (See below.)
+PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
 
-PDT is recognized as a treatment strategy that is both minimally invasive and minimally toxic, and lessens the need for surgery and scarring.
-
-<b>ALA:</b> The photosensitizing chemical frequently used in studies on PDT for LS is 5-aminolevulinic acid (5-ALA) gel ([https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 e.g.]).
 █████████████████████████████████████████████████████████████
 ==Studies==
-Main article: [[Phototherapy Studies]].
+Main article: [[Phototherapy Studies]].<br><br>
 Studies have found:
 #PDT causes LS lesions to disappear partially or completely in around 90% of patients.
 #PDT is more far effective than clob.
