@@ -2,9 +2,10 @@
 
 ==Studies==
 <b>1. Clob found to be more effective than [[tacrolimus]].</b> The majority of clob patients no longer had signs and symptoms of LS after 3 months of treatment.
-<blockquote>28 patients were assigned to the tacrolimus group and 27 patients to the clob group. Both groups showed a significant difference in the decrease of symptoms and signs of LS. At the end of the study, 28 participants (19 tacrolimus and 9 clob) still had some clinical signs of LS. However, a significantly higher number of patients in the clob group (n = 15) had absence of signs and symptoms of LS. No adverse events were reported.<br><br>
-(<i>[https://pubmed.ncbi.nlm.nih.gov/24704090/ A double-blind, randomized prospective study evaluating topical clob 0.05% versus topical tacrolimus 0.1% in patients with vulvar LS]</i>. 2014.)
 <blockquote>
+28 patients were assigned to the tacrolimus group and 27 patients to the clob group. Both groups showed a significant difference in the decrease of symptoms and signs of LS. At the end of the study, 28 participants (19 tacrolimus and 9 clob) still had some clinical signs of LS. However, a significantly higher number of patients in the clob group (n = 15) had absence of signs and symptoms of LS. No adverse events were reported.<br><br>
+(<i>[https://pubmed.ncbi.nlm.nih.gov/24704090/ A double-blind, randomized prospective study evaluating topical clob 0.05% versus topical tacrolimus 0.1% in patients with vulvar LS]</i>. 2014.)
+</blockquote>
 ==Impede tissue repair==
 Clob, unlike [[Protopic]], impedes tissue repair.
 <blockquote>While topical application of clobetasol propionate was found to delay re-epithelialization and infiltration of polymorphonuclear leucocyte, topical treatment with tacrolimus (protopic) showed patterns similar to that of the vehicle. ([https://pubmed.ncbi.nlm.nih.gov/23614749/ Study].)</blockquote>
