@@ -15,3 +15,4 @@ Male patient case:
 <blockquote>
 28 patients were assigned to the tacrolimus group and 27 patients to the clob group. Both groups showed a significant difference in the decrease of symptoms and signs of LS. At the end of the study, 28 participants (19 tacrolimus and 9 clob) still had some clinical signs of LS. However, a significantly higher number of patients in the clob group (n = 15) had absence of signs and symptoms of LS. No adverse events were reported.<br><br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/23614749/ Topical tacrolimus does not negatively impact acute skin wound healing]</i>. 2013.)
+</blockquote>
