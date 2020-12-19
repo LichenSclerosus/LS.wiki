@@ -42,5 +42,5 @@ This patient's condition didn't respond to [[PRP]] and [[Stem cell therapy]],([h
 █████████████████████████████████████████████████████████████
 ==Latest research==
 PubMed searches (sorted by most recent):
-#[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus+phototherapy&sort=date LS phototherapy]
-#[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus+photodynamic&sort=date LS photodynamic]
+#[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus+phototherapy&sort=date phototherapy + Lichen Sclerosus]
+#[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus+photodynamic&sort=date photodynamic + Lichen Sclerosus]
