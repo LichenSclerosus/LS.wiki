@@ -24,7 +24,13 @@ One month after treatment ended, only a small ratio of PDT patients' LS relapsed
 (<i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.)
 </blockquote>
 ----
-<b>3. Body LS successfully treated.</b><br>
+<b>3. Study of 100 LS patients finds PDT yields excellent results.</b><br>
+<blockquote>
+PDT has brought about a good therapeutic effect (complete or partial clinical remission), with 87.25% improvement rate in patients suffering from LS.
+(<i>[https://pubmed.ncbi.nlm.nih.gov/28526592/ Photodynamic therapy in the treatment of vulvar LS]</i>, 2017.)
+</blockquote>
+----
+<b>4. Body LS successfully treated.</b><br>
 Previous work has demonstrated successful treatment of [[body LS]] using UV-A1, and this study successfully treated a patient using UV-B.
 <blockquote>
 In 2002, Kreuter et al described 10 patients who were successfully treated for extragenital LS with UV-A1 phototherapy. Since a UV-A1 source was not available to us, we initiated thrice-weekly therapy with narrowband UV-B (NBUV-B). This regimen resulted in almost complete resolution of pruritus (itching) after only 3 phototherapy sessions. Therefore, the patient discontinued all topical therapy. The plaques stopped expanding, and after 1 month they were less discolored and significantly less indurated. Within 3 months, the abdominal plaques had nearly cleared.<br>
