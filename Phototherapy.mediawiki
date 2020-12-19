@@ -1,12 +1,12 @@
 <b>[https://en.wikipedia.org/wiki/Phototherapy Phototherapy]</b> uses specific light wavelengths to treat skin conditions.
 
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular([https://pubmed.ncbi.nlm.nih.gov/31299392/ 1]) sub-type of phototherapy that uses photosensitizing chemicals and molecular oxygen to kill cells. PDT is [[anti-infectant]] against bacteria, [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular([https://pubmed.ncbi.nlm.nih.gov/31299392/ 1]) sub-type of phototherapy that uses photosensitizing chemicals and molecular oxygen to kill cells. PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[fungi]] and [[anti-viral|viruses]] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 Source].)
 
 Research has found PDT to be more effective than [[clob]]. (See below.)
 
 PDT is recognized as a treatment strategy that is both minimally invasive and minimally toxic, and lessens the need for surgery and scarring.
 
-The photosensitizing chemical used in studies on PDT for LS is 5-aminolevulinic acid (5-ALA) gel.[https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 ^]
+<b>ALA:</b> The photosensitizing chemical frequently used in studies on PDT for LS is 5-aminolevulinic acid (5-ALA) gel ([https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 e.g.]).
 █████████████████████████████████████████████████████████████
 ==Studies==
 <b>1. Phototherapy successfully put LS into remission for 3 months.</b><br>
@@ -26,7 +26,7 @@ One month after treatment ended, only a small ratio of PDT patients' LS relapsed
 ----
 <b>3. Study of 100 LS patients finds PDT yields excellent results.</b><br>
 <blockquote>
-PDT has brought about a good therapeutic effect (complete or partial clinical remission), with 87.25% improvement rate in patients suffering from LS.
+PDT has brought about a good therapeutic effect (complete or partial clinical remission), with 87.25% improvement rate in patients suffering from LS.<br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/28526592/ Photodynamic therapy in the treatment of vulvar LS]</i>, 2017.)
 </blockquote>
 ----
