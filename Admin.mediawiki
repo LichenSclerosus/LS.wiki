@@ -1,12 +1,8 @@
 This wiki was written by [https://groups.io/g/LichenSclerosis/search?q=posterid:4698640 Scott Summers]. 
 
-I'm an engineer researching to try to cure my condition.
+I'm an engineer.
 ----
-===Sources===
-My understanding is based on:
-#Reading patient experiences on various sites.
-#Reading studies.
-#The partial success I've had so far.
+To use GitHub's dark mode, login and change your settings here: [https://github.com/settings/appearance https://github.com/settings/appearance]
 ----
 ===Discussion===
 Please feel free to disagree on any point. I appreciate the different experiences and knowledge everyone has!
