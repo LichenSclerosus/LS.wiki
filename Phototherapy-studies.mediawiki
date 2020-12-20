@@ -30,7 +30,7 @@ They used a "PhotoDyn 501," a term which a Google search only finds in research 
 ##The power density was determined using the power meter.
 ##The diameter of light spot was 2 cm. If the lesion diameter was larger than 2 cm, it was irradiated area after area. 
 #The treatment was administered 4 times at 2-week intervals (days 0, 14, 28, 42).
-##Outcomes were evaluated at day 56 (2 weeks after the final session).
+##Outcomes were evaluated on day 56 (2 weeks after the final session).
 █████████████████████████████████████████████████████████████
 ==Study of 100 LS patients finds PDT yields excellent results==
 <blockquote>
