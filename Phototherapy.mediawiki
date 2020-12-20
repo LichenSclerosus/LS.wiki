@@ -11,14 +11,14 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 █████████████████████████████████████████████████████████████
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
-#<b>#Photosensitizer gel:</b>
+#<b>Photosensitizer gel:</b>
 #:5-ALA (5-aminolevulinic acid)
-#<b>2. Incubation period:</b>
+#<b>Incubation period:</b>
 #:3 hrs (skin kept in darkness after application of gel)
-#<b>3. Lightdose:</b>
+#<b>Lightdose:</b>
 #:120 J/cm2 with red light (590-760 nm) and intensity of 204 mW/cm2.
 ----
-<b>Details:</b><br>
+<b>Details:</b>
 <blockquote>
 1. Gel:
 #13 studies used 5-ALA with concentrations of 20%, 10%, 5%.
