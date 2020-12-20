@@ -9,9 +9,12 @@ PDT was performed using the PhotoDyn 501, which emits light at 630 nm waveleng
 They used a "PhotoDyn 501," a term which a Google search only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
 █████████████████████████████████████████████████████████████
 ==PDT reduced symptoms more than Clob==
+<blockquote>
+(<i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.)
+</blockquote>
 <b>1. Results:</b>
-#PDT patients: 70% experienced complete disappearance of lesions. Another 20% experienced partial disappearance.
-#Clob patients: 35% experienced complete disappearance of lesions. Another 30% experienced partial disappearance.
+#PDT patients: 90% experienced disappearance of lesions. (Partial: 20%. Complete: 70%).
+#Clob patients: 60% experienced disappearance of lesions. (Partial: 30%. Complete: 35).
 #Relapse: One month after treatment ended, only a small ratio of PDT patients' LS relapsed, but all the Clob patients' LS relapsed.
 <b>2. Study size:</b> 43 patients.<br>
 <b>3. Materials:</b>
@@ -26,11 +29,8 @@ They used a "PhotoDyn 501," a term which a Google search only finds in research 
 ##The laser was then used (with 100 J/cm2 at 100 mW/cm2).
 ##The power density was determined using the power meter.
 ##The diameter of light spot was 2 cm. If the lesion diameter was larger than 2 cm, it was irradiated area after area. 
-#The treatment was repeated 3 times at 2-week intervals (days 0, 14, 28 and 42).
+#The treatment was administered 4 times at 2-week intervals (days 0, 14, 28, 42).
 ##Outcomes were evaluated at day 56 (2 weeks after the final session).
-<blockquote>
-(<i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.)
-</blockquote>
 █████████████████████████████████████████████████████████████
 ==Study of 100 LS patients finds PDT yields excellent results==
 <blockquote>
