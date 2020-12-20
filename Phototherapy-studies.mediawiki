@@ -1,6 +1,6 @@
-[[Phototherapy]] studies.
+Main article: [[Phototherapy]].
 
-==PDT successfully put LS into remission for 3 months==███████████████████████████
+==PDT successfully put LS into remission for 3 months==
 The treatment was then repeated as necessary.
 <blockquote>
 73 patients with LS were included in the study...<br><br>
@@ -15,8 +15,9 @@ They used a "PhotoDyn 501," a term which a Google search only finds in research 
 </blockquote>
 <b>1. Results:</b>
 #PDT patients: 90% experienced disappearance of lesions. (Partial: 20%. Complete: 70%).
-#Clob patients: 60% experienced disappearance of lesions. (Partial: 30%. Complete: 35).
-#Relapse: One month after treatment ended, only a small ratio of PDT patients' LS relapsed, but all the Clob patients' LS relapsed.
+#[[Clob]] patients: 60% experienced disappearance of lesions. (Partial: 30%. Complete: 35).
+#Relapse: One month after treatment ended, only 7% of PDT patients' LS relapsed, but all the Clob patients' LS relapsed.
+#:The PDT patient who relapsed was a particularly severe case, and was later disease-free after "a further 5 sessions" of PDT.
 <b>2. Study size:</b> 43 patients.<br>
 <b>3. Materials:</b>
 #5-ALA cream source: "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co. Ltd, Shanghai, China."
