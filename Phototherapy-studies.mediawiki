@@ -11,8 +11,10 @@ They used a "PhotoDyn 501," a term which a Google search only finds in research 
 █████████████████████████████████████████████████████████████
 ==PDT reduced symptoms more than Clob==
 <blockquote>
-(<i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.)
+<i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.
 </blockquote>
+
+This study found PDT to be more effective than clob "especially for sclerosis and atrophy, which are usually less treatable."
 <b>1. Results:</b>
 #PDT patients: 90% experienced disappearance of lesions. (Partial: 20%. Complete: 70%).
 #[[Clob]] patients: 60% experienced disappearance of lesions. (Partial: 30%. Complete: 35).
