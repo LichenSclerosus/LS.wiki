@@ -11,16 +11,15 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 █████████████████████████████████████████████████████████████
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
-<blockquote>
-<b>1. Photosensitizer gel:</b><br>
-  5-ALA (5-aminolevulinic acid)<br>
-<b>2. Incubation period:</b><br>
-  3 hrs (skin kept in darkness after application of gel)<br>
-<b>3. Lightdose:</b><br>
-  120 J/cm2 with red light (590-760 nm) and intensity of 204 mW/cm2.<br>
-</blockquote>
+#<b>#Photosensitizer gel:</b>
+#:5-ALA (5-aminolevulinic acid)
+#<b>2. Incubation period:</b>
+#:3 hrs (skin kept in darkness after application of gel)
+#<b>3. Lightdose:</b>
+#:120 J/cm2 with red light (590-760 nm) and intensity of 204 mW/cm2.
 ----
 <b>Details:</b><br>
+<blockquote>
 1. Gel:
 #13 studies used 5-ALA with concentrations of 20%, 10%, 5%.
 #3 studies used MAL (methyl aminolevulinate).
@@ -30,6 +29,7 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #Studies generally used red light (median 630 nm).
 #Light dose ranged from 9 to 180 J/cm2.
 #Light intensity ranged from 40 to 700 mW/cm2.
+</blockquote>
 █████████████████████████████████████████████████████████████
 ==Patient cases==
 This patient reports her condition didn't respond to [[PRP]] and [[Stem cell therapy]],([https://groups.io/g/LichenSclerosis/message/153418 1]) but she believes phototherapy is helping.([https://groups.io/g/LichenSclerosis/message/154081?p=,,,20,0,0,0::Created,,UVB,20,2,0,74192865 2]) "I would try UVB narrowband light. You can buy a small unit quite cheaply."([https://groups.io/g/LichenSclerosis/message/153608?p=,,,20,0,0,0::Created,,UVB,20,2,0,69611846 3])
