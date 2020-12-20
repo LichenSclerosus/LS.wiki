@@ -1,6 +1,6 @@
 <b>[https://en.wikipedia.org/wiki/Phototherapy Phototherapy]</b> uses specific light wavelengths to treat skin conditions.
 
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is a sub-type of phototherapy that uses a light-activated gel to kill cells. PDT is increasingly popular.[https://pubmed.ncbi.nlm.nih.gov/31299392/ ^]
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is a sub-type of phototherapy that uses a gel that kills cells when it's activated by light. PDT is increasingly popular.[https://pubmed.ncbi.nlm.nih.gov/31299392/ ^]
 
 PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
