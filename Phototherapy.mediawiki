@@ -1,18 +1,18 @@
 <b>[https://en.wikipedia.org/wiki/Phototherapy Phototherapy]</b> uses specific light wavelengths to treat skin conditions.
 
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is an increasingly popular[https://pubmed.ncbi.nlm.nih.gov/31299392/ ^] sub-type of phototherapy that uses a light-activated gel to kill cells. 
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is a sub-type of phototherapy that uses a light-activated gel to kill cells. PDT is increasingly popular[https://pubmed.ncbi.nlm.nih.gov/31299392/ ^]
 
 PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
 █████████████████████████████████████████████████████████████
 ==Studies==
 [[Phototherapy studies]] have found:
-#PDT causes LS lesions to disappear partially or completely in around 90% of patients in multiple studies.
-#PDT is far more effective than [[clob]]. (70% of PDT patients experienced complete disappearance of lesions, vs only 35% of Clob patients.)
+#PDT causes LS lesions to disappear partially or completely in around 90% of patients.
+#PDT is far more effective than [[clob]]. (Lesions disappeared completely in 35% of Clob patients, but in 70% of PDT patients.)
 
 █████████████████████████████████████████████████████████████
 ==Patient cases==
-This patient's condition didn't respond to [[PRP]] and [[Stem cell therapy]],([https://groups.io/g/LichenSclerosis/message/153418 1]) but she believes phototherapy is helping.([https://groups.io/g/LichenSclerosis/message/154081?p=,,,20,0,0,0::Created,,UVB,20,2,0,74192865 2]) "I would try UVB narrowband light. You can buy a small unit quite cheaply."([https://groups.io/g/LichenSclerosis/message/153608?p=,,,20,0,0,0::Created,,UVB,20,2,0,69611846 3])
+This patient reports her condition didn't respond to [[PRP]] and [[Stem cell therapy]],([https://groups.io/g/LichenSclerosis/message/153418 1]) but she believes phototherapy is helping.([https://groups.io/g/LichenSclerosis/message/154081?p=,,,20,0,0,0::Created,,UVB,20,2,0,74192865 2]) "I would try UVB narrowband light. You can buy a small unit quite cheaply."([https://groups.io/g/LichenSclerosis/message/153608?p=,,,20,0,0,0::Created,,UVB,20,2,0,69611846 3])
 █████████████████████████████████████████████████████████████
 ==Latest research==
 PubMed searches (sorted by most recent):
