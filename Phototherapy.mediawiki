@@ -11,11 +11,11 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 #PDT is far more effective than [[clob]]. (Lesions disappeared completely in 35% of Clob patients, and in 70% of PDT patients.)
 █████████████████████████████████████████████████████████████
 ==Methods==
-A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 systematic literature search] of PDT methods for vulvar LS proposes this standardized protocol:
+A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
 #Photosensitizer gel: 5% 5-ALA
 #Incubation period: 3 hrs (skin kept in darkness after application of gel)
 #Laser dose: 120 J/cm2 with red light (590-760 nm) and intensity of 204 mW/cm2.
-
+----
 <b>Details:</b><br>
 1. Gel:
 #13 studies used 5-ALA (5-aminolevulinic acid) with concentrations of 20%, 10%, 5%.
