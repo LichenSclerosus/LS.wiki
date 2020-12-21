@@ -19,7 +19,7 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #:3 hrs <i>(skin kept in darkness after application of gel)</i>
 #<b>Light dose:</b>
 ##120 J/cm2 <i>(joules per square centimeter)</i>
-##Red light at 590-760 nm <i>(nano-meters, which measures the wavelength of light (the color))</i>
+##Red light at 590-760 nm <i>(nanometers, which measures the color of light (the wavelength))</i>
 ##Power intensity of 204 mW/cm2 <i>(milliwatts per square centimeter)</i>
 ----
 <b>Details:</b>
