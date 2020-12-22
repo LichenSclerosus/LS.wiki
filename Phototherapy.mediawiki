@@ -17,10 +17,10 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #:5-ALA - <i>(5-aminolevulinic acid)</i>
 #<b>Incubation period:</b>
 #:3 hrs - <i>(skin kept in darkness after application of gel)</i>
-#<b>Light dose:</b>
-##Red light at 590-760 nm - <i>(nanometers, which measures the color of light (the wavelength))</i>
-##120 J/cm2 - <i>(joules per square centimeter)</i>
-##Light intensity of 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
+#<b>Light:</b>
+##Red light: 590-760 nm - <i>(nanometers, which measures the color of light (the wavelength))</i>
+##Light dose: 120 J/cm2 - <i>(joules per square centimeter)</i>
+##Light intensity: 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
 ----
 <b>Details:</b>
 <blockquote>
