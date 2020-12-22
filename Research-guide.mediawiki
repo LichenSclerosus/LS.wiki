@@ -7,14 +7,16 @@ The latest medical studies can be searched here.<br>
 The best group for discussion and help.
 ----
 <b>More sites:</b>
-#[https://www.earthclinic.com/cures/lichen-sclerosus.html Earth Clinic]
-#[https://abchomeopathy.com/forum2.php/226165/ ABC Homeopathy]
-#[https://www.lichensclerosusforum.com/ Forum at Perrin Naturals]
+#Patient forums:
+##[https://www.earthclinic.com/cures/lichen-sclerosus.html Earth Clinic]
+##[https://abchomeopathy.com/forum2.php/226165/ ABC Homeopathy]
+##[https://www.lichensclerosusforum.com/ Forum at Perrin Naturals]
 #[https://www.wikigenes.org/e/mesh/e/14317.html WikiGenes]
 ----
 === General medical sites ===
 #[https://www.healthline.com/ Healthline] has study-backed advice on many medical topics.
 #[https://draxe.com/ DrAxe.com] has study-backed advice on many essential oils.
+#[https://www.researchgate.net ResearchGate] is a social network for scientists that lets users post questions and get answers from scientists ([https://www.researchgate.net/post/How-can-I-measure-the-intensity-power-density-of-a-laser example])
 ----
 === Knowledge management programs ===
-#[http://www.evernote.com/ EverNote] is a good, free knowledge management program for organizing notes.
+#[http://www.evernote.com/ EverNote] is a free knowledge management program for organizing notes.
