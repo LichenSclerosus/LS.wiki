@@ -17,5 +17,10 @@ In one study, people with recurrent UTIs given a mix of herbal extracts containi
 Although the results from this study seem promising, no human studies have directly examined the effect of goldenseal on UTIs or yeast infections to date. 
 </blockquote>
 
+<blockquote>
+H. canadensis leaf extracts possess a mixture of constituents that act against MRSA via several different mechanisms. These findings lend support for the traditional application of crude H. canadensis extracts in the prevention of infection.
+[https://pubmed.ncbi.nlm.nih.gov/22814821/ 2012]
+</blockquote>
+
 ==More info==
 #[https://pubmed.ncbi.nlm.nih.gov/?term=goldenseal&sort=date PubMed latest studies on Goldenseal]
