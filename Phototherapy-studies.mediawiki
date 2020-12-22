@@ -8,7 +8,9 @@ The treatment was then repeated as necessary.
 PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
 (<i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of PDT of LS?] (Not significantly.)</i>, 2020.)
 </blockquote>
-They used a "PhotoDyn 501," a term which a Google search only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
+They used a "PhotoDyn 501," a term which [https://www.google.com/search?q=%22PhotoDyn+501%22 a Google search] only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
+A [https://www.google.com/search?ei=S2_iX4-sO9DF-gTL8rbgDg&q=%22photodyn%22 search for PhotoDyn] yields a [http://photodyn.org/ university research group], but their site has no mention of phototherapy.
+[https://www.medicalexpo.com/prod/hydrosun-medizintechnik/product-68795-903563.html PhotoDyn®750] (not available).
 █████████████████████████████████████████████████████████████
 ==PDT reduced symptoms more than Clob==
 <blockquote>
