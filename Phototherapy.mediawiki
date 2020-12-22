@@ -14,13 +14,13 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
 #<b>Photosensitizer gel:</b>
-#:5-ALA - <i>(5-aminolevulinic acid)</i>
+#:5-ALA  - <i>(5-aminolevulinic acid)</i>
 #<b>Incubation period:</b>
-#:3 hrs - <i>(skin kept in darkness after application of gel)</i>
+#:3 hrs  - <i>(skin kept in darkness after application of gel)</i>
 #<b>Light:</b>
-##Red light: 590-760 nm - <i>(nanometers, which measures the color of light (the wavelength))</i>
-##Light dose: 120 J/cm2 - <i>(joules per square centimeter)</i>
-##Light intensity: 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
+##Red light: 590-760 nm  - <i>(nanometers, which measures the color of light (the wavelength))</i>
+##Light dose: 120 J/cm2  - <i>(joules per square centimeter)</i>
+##Light intensity: 204 mW/cm2  - <i>(milliwatts per square centimeter)</i>
 ##:<i>(Power density is an interchangeable term that's used in some studies. "Power density can also be referred to as irradiance or light intensity and is expressed as mW/cm2."[https://web.archive.org/web/20201023092750/https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1806-83242015000100257 ^])</i>
 ----
 <b>Details:</b>
