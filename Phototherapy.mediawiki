@@ -20,7 +20,7 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #<b>Light dose:</b>
 ##Red light at 590-760 nm - <i>(nanometers, which measures the color of light (the wavelength))</i>
 ##120 J/cm2 - <i>(joules per square centimeter)</i>
-##Power intensity of 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
+##Light intensity of 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
 ----
 <b>Details:</b>
 <blockquote>
