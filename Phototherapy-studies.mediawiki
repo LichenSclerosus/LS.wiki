@@ -11,13 +11,6 @@ PDT was performed using the PhotoDyn 501, which emits light at 630 nm waveleng
 They used a "PhotoDyn 501," a term which [https://www.google.com/search?q=%22PhotoDyn+501%22 a Google search] only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
 A [https://www.google.com/search?ei=S2_iX4-sO9DF-gTL8rbgDg&q=%22photodyn%22 search for PhotoDyn] yields a [http://photodyn.org/ university research group], but their site has no mention of phototherapy.
 [https://www.medicalexpo.com/prod/hydrosun-medizintechnik/product-68795-903563.html PhotoDyn®750] (not available).
-█████████████████████████████████████████████████████████████
-==PDT successfully put LS into remission for 3 months==
-Result: PDT was effective for 92.31% of patients.
-Study size: 13 patients.
-Side effects: "PDT was mildly toxic in most patients." (This study used a 5-ALA concentration of 20%, which is double the 10% that's since been proposed as the standard protocol.)
-Conclusion: "ALA-PDT is a safe and effective method for the treatment of VLS, and the therapeutic effects can be maintained for at least 3 months. The therapeutic effects may decrease during the 3-6-month period after PDT."
-(<i>[https://pubmed.ncbi.nlm.nih.gov/31704505/ Evaluation of the efficacy of 5-ALA PDT for the treatment of vulvar LS]</i>, 2020.)
 
 █████████████████████████████████████████████████████████████
 ==PDT reduced symptoms more than Clob==
@@ -53,6 +46,14 @@ This study found PDT to be more effective than clob "especially for sclerosis an
 PDT has brought about a good therapeutic effect (complete or partial clinical remission), with 87.25% improvement rate in patients suffering from LS.<br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/28526592/ Photodynamic therapy in the treatment of vulvar LS]</i>, 2017.)
 </blockquote>
+█████████████████████████████████████████████████████████████
+==Another study finding around 90% of patients improving==
+Result: PDT was effective for 92.31% of patients.
+Study size: 13 patients.
+Side effects: "PDT was mildly toxic in most patients." (This study used a 5-ALA concentration of 20%, which is double the 10% that's since been proposed as the standard protocol.)
+Conclusion: "ALA-PDT is a safe and effective method for the treatment of VLS, and the therapeutic effects can be maintained for at least 3 months. The therapeutic effects may decrease during the 3-6-month period after PDT."
+(<i>[https://pubmed.ncbi.nlm.nih.gov/31704505/ Evaluation of the efficacy of 5-ALA PDT for the treatment of vulvar LS]</i>, 2020.)
+
 █████████████████████████████████████████████████████████████
 ==Body LS successfully treated==
 Previous work has demonstrated successful treatment of [[body LS]] using UV-A1, and this study successfully treated a patient using UV-B.
