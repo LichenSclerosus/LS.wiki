@@ -14,24 +14,26 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
 #<b>Photosensitizer gel:</b>
-#:5-ALA
-###<i>(5-aminolevulinic acid)</i>
-###13 studies used 5-ALA with concentrations of 20%, 10%, 5%.
-###3 studies used MAL (methyl aminolevulinate).
+#:5-ALA - <i>(5-aminolevulinic acid)</i>
 #<b>Incubation period:</b>
-#:3 hrs
-###<i>(skin kept in darkness after application of gel)</i>
-###Range that studies tried: 2-6 hrs
-#<b>Light:</b>
-##Red light: 630 nm
-###<i>(nanometers measures the color of light (the wavelength))</i>
-###Range that studies tried: 590-760 cm
-##Light dose: 120 J/cm2
-###<i>(joules per square centimeter)</i>
-###Range that studies tried: 9 to 180 J/cm2
-##Light intensity: 204 mW/cm2
-###<i>(milliwatts per square centimeter)</i>
-###Range that studies tried: 40 to 700 mW/cm2
+#:3 hrs - <i>(skin kept in darkness after application of gel)</i>
+#<b>Light dose:</b>
+##Red light at 590-760 nm - <i>(nanometers, which measures the color of light (the wavelength))</i>
+##120 J/cm2 - <i>(joules per square centimeter)</i>
+##Power intensity of 204 mW/cm2 - <i>(milliwatts per square centimeter)</i>
+----
+<b>Details:</b>
+<blockquote>
+1. Gel:
+#13 studies used 5-ALA with concentrations of 20%, 10%, 5%.
+#3 studies used MAL (methyl aminolevulinate).
+2. Incubation period:
+#Ranged from 2 to 6 hrs.
+3. Light:
+#Studies generally used red light (median 630 nm). (One study found green light caused less pain during the 10 min treatment.([https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 2017]))
+#Light dose ranged from 9 to 180 J/cm2.
+#Light intensity ranged from 40 to 700 mW/cm2.
+</blockquote>
 █████████████████████████████████████████████████████████████
 ==Patient cases==
 This patient reports her condition didn't respond to [[PRP]] and [[Stem cell therapy]],([https://groups.io/g/LichenSclerosis/message/153418 1]) but she believes phototherapy is helping.([https://groups.io/g/LichenSclerosis/message/154081?p=,,,20,0,0,0::Created,,UVB,20,2,0,74192865 2]) "I would try UVB narrowband light. You can buy a small unit quite cheaply."([https://groups.io/g/LichenSclerosis/message/153608?p=,,,20,0,0,0::Created,,UVB,20,2,0,69611846 3])
