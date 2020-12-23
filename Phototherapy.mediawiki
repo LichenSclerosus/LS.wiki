@@ -7,9 +7,10 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 ==Studies==
 [[Phototherapy studies]] have found:
 #PDT causes LS lesions to disappear partially or completely in around 90% of patients.
-#PDT is far more effective than [[clob]].
-##Using PDT improved symptoms "especially for sclerosis and atrophy, which are usually less treatable."
+#PDT is far more effective than [[clob]].[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Phototherapy-studies#1_PDT_reduced_symptoms_more_than_Clob ^]
+##PDT improved symptoms "especially for sclerosis and atrophy, which are usually less treatable."
 ##Lesions disappeared completely in 35% of Clob patients, and in 70% of PDT patients.
+#If patients' symptoms return, after a 3 month break, they can do more sessions as needed.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
 █████████████████████████████████████████████████████████████
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
@@ -19,15 +20,20 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #:3 hrs  - <i>(skin kept in darkness after application of gel)</i>
 #<b>Light:</b>
 ##Red light: 630 nm  - <i>(nanometers, which measures the color of light (the wavelength))</i>
-##Light dose: 120 J/cm2  - <i>(joules per square centimeter)</i>
 ##Light intensity: 204 mW/cm2  - <i>(milliwatts per square centimeter)</i>
-##:<i>(Power density is an interchangeable term that's used in some studies. "Power density can also be referred to as irradiance or light intensity and is expressed as mW/cm2."[https://web.archive.org/web/20201023092750/https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1806-83242015000100257 ^])</i>
+##:<i>(Power density is an interchangeable term that's used in some studies. "Power density can also be referred to as irradiance or light intensity and is expressed as mW/cm2."</i>[https://web.archive.org/web/20201023092750/https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1806-83242015000100257 ^])
+##Light dose: 120 J/cm2  - <i>(joules per square centimeter)</i>
+#:<i>Light dose = mW/cm2 * time.</i>[https://www.researchgate.net/post/How-can-I-calculate-the-UV-dose-in-J-m2/55963efa6307d970548b459a/citation/download ^]
+#<b>Session schedule:</b>
+##Example 1: 4 sessions, every 2 weeks.[http://www.medicaljournals.se/acta/content_files/additional_content/4629AppendixS1.pdf ^]
+##Example 2 & 3: 10 sessions, every 1 week.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^][https://pubmed.ncbi.nlm.nih.gov/28526592/ ^]
 ----
 <b>Details:</b>
 <blockquote>
 <b>1. Gel:</b>
 #13 studies used 5-ALA with concentrations of 20%, 10%, 5%.
 #3 studies used MAL (methyl aminolevulinate).
+#5-ALA is "applied evenly to lesions plus a 1-cm margin."[http://www.medicaljournals.se/acta/content_files/additional_content/4629AppendixS1.pdf ^]
 <b>2. Incubation period:</b>
 #Ranged from 2 to 6 hrs.
 <b>3. Light:</b>
