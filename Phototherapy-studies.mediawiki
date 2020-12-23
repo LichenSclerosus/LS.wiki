@@ -1,19 +1,8 @@
 Main article: <b>[[Phototherapy]]</b>.
 
 Most studies are on [[female patients]], but PDT has been found to be effective for [[male patients]] also.([https://pubmed.ncbi.nlm.nih.gov/31978566/ 2020])
-==PDT successfully put LS into remission for 3 months==
-The treatment was then repeated as necessary.
-<blockquote>
-73 patients with LS were included in the study...<br><br>
-PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
-(<i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of PDT of LS?] (Not significantly.)</i>, 2020.)
-</blockquote>
-They used a "PhotoDyn 501," a term which [https://www.google.com/search?q=%22PhotoDyn+501%22 a Google search] only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
-A [https://www.google.com/search?ei=S2_iX4-sO9DF-gTL8rbgDg&q=%22photodyn%22 search for PhotoDyn] yields a [http://photodyn.org/ university research group], but their site has no mention of phototherapy.
-[https://www.medicalexpo.com/prod/hydrosun-medizintechnik/product-68795-903563.html PhotoDyn®750] (not available).
-
 █████████████████████████████████████████████████████████████
-==PDT reduced symptoms more than Clob==
+==1. PDT reduced symptoms more than Clob==
 <blockquote>
 <i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.
 </blockquote>
@@ -41,13 +30,24 @@ This study found PDT to be more effective than clob "especially for sclerosis an
 #The treatment was administered 4 times at 2-week intervals (days 0, 14, 28, 42).
 ##Outcomes were evaluated on day 56 (2 weeks after the final session).
 █████████████████████████████████████████████████████████████
-==Study of 100 LS patients finds PDT yields excellent results==
+==2. PDT successfully put LS into remission for 3 months==
+The treatment was then repeated as necessary.
+<blockquote>
+73 patients with LS were included in the study...<br><br>
+PDT was performed using the PhotoDyn 501, which emits light at 630 nm wavelength and power density of 204 mW/cm². Focal lesions were exposed for 10 min once weekly for a total of 10 weeks.<br><br>
+(<i>[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 Does HPV infection impact results of PDT of LS?] (Not significantly.)</i>, 2020.)
+</blockquote>
+They used a "PhotoDyn 501," a term which [https://www.google.com/search?q=%22PhotoDyn+501%22 a Google search] only finds in research articles. It's described as a "halogen lamp,"[https://www.sciencedirect.com/science/article/abs/pii/S157210001830348X ^] and a "broad band light source."[https://pubmed.ncbi.nlm.nih.gov/16285312/ ^]
+A [https://www.google.com/search?ei=S2_iX4-sO9DF-gTL8rbgDg&q=%22photodyn%22 search for PhotoDyn] yields a [http://photodyn.org/ university research group], but their site has no mention of phototherapy.
+[https://www.medicalexpo.com/prod/hydrosun-medizintechnik/product-68795-903563.html PhotoDyn®750] (not available).
+█████████████████████████████████████████████████████████████
+==3. Study of 100 LS patients finds PDT yields excellent results==
 <blockquote>
 PDT has brought about a good therapeutic effect (complete or partial clinical remission), with 87.25% improvement rate in patients suffering from LS.<br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/28526592/ Photodynamic therapy in the treatment of vulvar LS]</i>, 2017.)
 </blockquote>
 █████████████████████████████████████████████████████████████
-==Another study finding around 90% of patients improving==
+==4. Another study finding around 90% of patients improving==
 Result: PDT was effective for 92.31% of patients.
 Study size: 13 patients.
 Side effects: "PDT was mildly toxic in most patients." (This study used a 5-ALA concentration of 20%, which is double the 10% that's since been proposed as the standard protocol.)
@@ -55,7 +55,7 @@ Conclusion: "ALA-PDT is a safe and effective method for the treatment of VLS, an
 (<i>[https://pubmed.ncbi.nlm.nih.gov/31704505/ Evaluation of the efficacy of 5-ALA PDT for the treatment of vulvar LS]</i>, 2020.)
 
 █████████████████████████████████████████████████████████████
-==Body LS successfully treated==
+==5. Body LS successfully treated==
 Previous work has demonstrated successful treatment of [[body LS]] using UV-A1, and this study successfully treated a patient using UV-B.
 <blockquote>
 In 2002, Kreuter et al described 10 patients who were successfully treated for extragenital LS with UV-A1 phototherapy. Since a UV-A1 source was not available to us, we initiated thrice-weekly therapy with narrowband UV-B (NBUV-B). This regimen resulted in almost complete resolution of pruritus (itching) after only 3 phototherapy sessions. Therefore, the patient discontinued all topical therapy. The plaques stopped expanding, and after 1 month they were less discolored and significantly less indurated. Within 3 months, the abdominal plaques had nearly cleared.<br>
