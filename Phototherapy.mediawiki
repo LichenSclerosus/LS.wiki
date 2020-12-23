@@ -36,7 +36,7 @@ A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods fo
 #Studies generally used red light (median 630 nm, range found in studies: 590-760 nm). (One study found green light caused less pain during the 10 min treatment.([https://www.sciencedirect.com/science/article/abs/pii/S1572100016300904 2017]))
 #Light intensity ranged from 40 to 700 mW/cm2.
 #Light dose ranged from 9 to 180 J/cm2.
-#:<i>Light dose is described as equal to mW/cm2 * time.</i>[https://www.researchgate.net/post/How-can-I-calculate-the-UV-dose-in-J-m2/55963efa6307d970548b459a/citation/download ^] A more precise measurement that accounts for distance from the light source can be obtained by using a lux meter.[https://www.researchgate.net/post/How-can-I-calculate-the-UV-dose-in-J-m2/5ecd06631d2c484e38470266/citation/download ^]
+#:<i>Light dose is described as equal to mW/cm2 * time.</i>[https://www.researchgate.net/post/How-can-I-calculate-the-UV-dose-in-J-m2/55963efa6307d970548b459a/citation/download ^] <i>A more precise measurement that accounts for distance from the light source can be obtained by using a lux meter.</i>[https://www.researchgate.net/post/How-can-I-calculate-the-UV-dose-in-J-m2/5ecd06631d2c484e38470266/citation/download ^]
 <b>4. Session schedule:</b>
 #Example 1: 4 sessions, every 2 weeks.[http://www.medicaljournals.se/acta/content_files/additional_content/4629AppendixS1.pdf ^]
 #Example 2 & 3: 10 sessions, every 1 week.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^][https://pubmed.ncbi.nlm.nih.gov/28526592/ ^]
