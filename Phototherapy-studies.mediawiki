@@ -1,7 +1,6 @@
 Main article: <b>[[Phototherapy]]</b>.
 
 Most studies are on [[female patients]], but PDT has been found to be effective for [[male patients]] also.([https://pubmed.ncbi.nlm.nih.gov/31978566/ 2020])
-█████████████████████████████████████████████████████████████
 ==1. PDT reduced symptoms more than Clob==
 <blockquote>
 <i>[https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2341 Comparison of 5-Aminolevulinic Acid PDT and Clob in Treatment of Vulvar LS]</i>, 2016.
@@ -48,11 +47,13 @@ PDT has brought about a good therapeutic effect (complete or partial clinical re
 </blockquote>
 █████████████████████████████████████████████████████████████
 ==4. Another study finding around 90% of patients improving==
-Result: PDT was effective for 92.31% of patients.
-Study size: 13 patients.
-Side effects: "PDT was mildly toxic in most patients." (This study used a 5-ALA concentration of 20%, which is double the 10% that's since been proposed as the standard protocol.)
-Conclusion: "ALA-PDT is a safe and effective method for the treatment of VLS, and the therapeutic effects can be maintained for at least 3 months. The therapeutic effects may decrease during the 3-6-month period after PDT."
+#Result: PDT was effective for 92.31% of patients.
+#Study size: 13 patients.
+#Side effects: "PDT was mildly toxic in most patients." (This study used a 5-ALA concentration of 20%, which is double the 10% that's since been proposed as the standard protocol.)
+Conclusion:
+<blockquote>ALA-PDT is a safe and effective method for the treatment of VLS, and the therapeutic effects can be maintained for at least 3 months. The therapeutic effects may decrease during the 3-6-month period after PDT."<br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/31704505/ Evaluation of the efficacy of 5-ALA PDT for the treatment of vulvar LS]</i>, 2020.)
+</blockquote>
 
 █████████████████████████████████████████████████████████████
 ==5. Body LS successfully treated==
