@@ -1,4 +1,4 @@
-<b>Ozonated Olive Oil (OOO)</b> is an [[anti-inflammatories|anti-inflammatory]] and powerful [[anti-infectant]]. 
+<b>Ozonated Oil (OOO)</b> is an [[anti-inflammatories|anti-inflammatory]] and powerful [[anti-infectant]]. 
 
 It's effective against "bacteria, viruses, fungi, yeast and protozoa." ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3312702/ Study].)
 
@@ -32,6 +32,21 @@ Reported success using OOO for [[fungi|yeast infections]], which could play a ro
 Reported success using OOO for [[tissue repair|healing scars]], which could maybe benefit LS patients for whom runaway inflammation has made elastic vaginal or foreskin tissue take on characteristics of scar tissue.
 <blockquote> My scars are from cystic acne and are dark and deep. They have lightened considerably in just a few weeks... Everything I've put this on slowly gets better and better. ([https://www.amazon.com/gp/customer-reviews/R1EIXNVWGYR5BL/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8&ASIN=B00BI1743Q Amazon customer review]</blockquote>
 ----
+==Oil type==
+One study found ozonated Sesame oil significantly increased wound closure, but ozonated Olive Oil and ozonated Linseed oil did not. It confirmed previous findings that only ozonated oil with a peroxide value of 1500 was effective.
+<blockquote>
+This work is the continuance of our previous study where we have shown that only a specific level of peroxidation (expressed as peroxide value about 1500) of ozonated sesame oil is able to significantly accelerate the first phase of wound healing in SKH1 mice (Valacchi et al., 2011). There this study was performed to evaluate the wound healing properties of different ozonated oils... with the same peroxide values...<br><br>
+
+Only the treatment with Ozonated Sesame Oil had a significant effect on the wound closure rate... It is possible that, in our experimental procedure, the treatment with Ozonated Olive Oil is not able to activate all the pathways involved in the wound healing process... This discrepancy could be a consequence of the low level n-6 present in olive oil, and therefore the lower level of the “bioactive products” such as 4-HNE...<br><br>
+
+These results demonstrate that application of ozonated oils, especially the ozonated sesame oil with a peroxidation value around 1500, can improve acute cutaneous wound repair in the SKH1 murine (mouse) model by affecting the early phases of the process.<br><br>
+
+(<i>[https://pubmed.ncbi.nlm.nih.gov/24144953/ Ozonated oils as functional dermatological matrices: effects on the wound healing process using SKH1 mice]</i>, 2013.)
+</blockquote>
+The study found that if the oil was too ozonated, it impeded wound healing.
+<blockquote>
+Highly ozonated Sesame Oil (peroxidation levels of 3000) "had an inhibitory effect on the wound healing process. Such an effect could be a consequence of NFkB inhibition (Valacchi et al., 2011). This hypothesis would parallel previous work where exposure of aged mice to ozone would delay wound healing process because the high oxidative levels derived from both ozone exposure and the increased physiological oxidative stress present in the old animals (Lim et al., 2006).
+</blockquote>
 ==Potential negatives==
 This older study (2010) found Ozone therapy created negative effects in aged mice.
 <blockquote>O3 exposure has different effects depending on the age of the mice. In fact, it significantly delayed wound closure in old mice, while in young mice, it led to accelerated trend during the first few days of the exposure...<br><br>
