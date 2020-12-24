@@ -4,11 +4,11 @@ It is "minimally invasive and can be performed in an office setting under local 
 
 ==Female LS==
 <b>Study:</b><br>
-[https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br><br>
+[https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
 
 <b>Results:</b><br>
 The 3 patients... experienced relief of symptoms and complete amelioration of LS lesions within 6 weeks. Furthermore, they maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment. 
-One of the patient's LS completely resolved "10 days after the first treatment session." No adverse events were reported.<br><br>
+One of the patient's LS completely resolved "10 days after the first treatment session." No adverse events were reported.<br>
 
 <b>Method:</b>
 <blockquote>
@@ -24,6 +24,6 @@ One of the patient's LS completely resolved "10 days after the first treatment s
 HT1C has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.
 </blockquote>
 
-<b>Tissue needling:</b>
+<b>Tissue needling:</b><br>
 "Part of the improvement could be due to the tissue needling involved in the collagen injection process."
 ==Male LS==
