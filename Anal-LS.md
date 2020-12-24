@@ -1,1 +1,0 @@
-Some patients find it more comfortable to sit on a [[donut cushion]].
