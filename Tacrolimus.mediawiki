@@ -11,7 +11,7 @@ Male patient case:
 (<i>[https://pubmed.ncbi.nlm.nih.gov/24704090/ A double-blind, randomized prospective study evaluating topical clob 0.05% versus topical tacrolimus 0.1% in patients with vulvar LS]</i>. 2014.)
 </blockquote>
 ----
-<b>2. Tacrolimus, unlike [[Clob]], does not impede tissue repair.</b>
+<b>2. Tacrolimus, unlike [[Clob]], does not impede [[tissue repair]].</b>
 <blockquote>
 While topical application of clob was found to delay re-epithelialization and infiltration of polymorphonuclear leucocyte, topical treatment with tacrolimus showed patterns similar to that of the vehicle. In the tacrolimus-treated group, mRNA expression levels of IL-1α and TGF-β were slightly decreased, while the others were similar with the vehicle-treated group. Unlike steroid, topical tacrolimus, therefore, did not disturb the wound healing process in a murine skin wound model.<br><br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/23614749/ Topical tacrolimus does not negatively impact acute skin wound healing]</i>. 2013.)
