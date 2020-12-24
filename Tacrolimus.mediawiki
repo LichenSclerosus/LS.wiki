@@ -13,6 +13,6 @@ Male patient case:
 ----
 <b>2. Tacrolimus, unlike [[Clob]], does not impede tissue repair.</b>
 <blockquote>
-28 patients were assigned to the tacrolimus group and 27 patients to the clob group. Both groups showed a significant difference in the decrease of symptoms and signs of LS. At the end of the study, 28 participants (19 tacrolimus and 9 clob) still had some clinical signs of LS. However, a significantly higher number of patients in the clob group (n = 15) had absence of signs and symptoms of LS. No adverse events were reported.<br><br>
+While topical application of clob was found to delay re-epithelialization and infiltration of polymorphonuclear leucocyte, topical treatment with tacrolimus showed patterns similar to that of the vehicle. In the tacrolimus-treated group, mRNA expression levels of IL-1α and TGF-β were slightly decreased, while the others were similar with the vehicle-treated group. Unlike steroid, topical tacrolimus, therefore, did not disturb the wound healing process in a murine skin wound model.<br><br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/23614749/ Topical tacrolimus does not negatively impact acute skin wound healing]</i>. 2013.)
 </blockquote>
