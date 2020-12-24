@@ -20,11 +20,6 @@ BXO study.
 
 [[Dr. Shallenberger]].
 ----
-==Enhanced microcirculation:</b>==
-This study states ozone enhances microcirculation.
-<blockquote>As for the oral infections (aphthae, HV-I, opportunistic superinfections, or acne) the earliest as possible application of ozonated ointments, by minimizing pathogen diffusion and enhancing microcirculation, reduces the swelling, destroys the pathogen, and allows a rapid healing. ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2910505/ Study].)</blockquote>
-That study also confirms ozone use on mucosa (mucosal membranes). Mucosa are the more sensitive skin found in the mouth, the vagina, and, in uncircumcised males, the glans and the inside of the foreskin.
-----
 ==Patient cases==
 <b>1. Yeast infections:</b><br>
 Reported success using OOO for [[fungi|yeast infections]], which could play a role in some patients' LS (both female and male).
@@ -49,8 +44,19 @@ The study found that if the oil was too ozonated, it impeded wound healing.
 <blockquote>
 Highly ozonated Sesame Oil (peroxidation levels of 3000) "had an inhibitory effect on the wound healing process. Such an effect could be a consequence of NFkB inhibition (Valacchi et al., 2011). This hypothesis would parallel previous work where exposure of aged mice to ozone would delay wound healing process because the high oxidative levels derived from both ozone exposure and the increased physiological oxidative stress present in the old animals (Lim et al., 2006).
 </blockquote>
+----
+==Reduces oxidative stress==
+One study examining biochemical markers found treating wounds with ozonated air and ozonated sunflower oil decreased oxidative stress.
+<blockquote>
+(<i>[https://pubmed.ncbi.nlm.nih.gov/16198334/ Therapeutic efficacy of ozone in patients with diabetic foot]</i>, 2005.)
+</blockquote>
+----
+==Enhanced microcirculation:</b>==
+This study states ozone enhances microcirculation.
+<blockquote>As for the oral infections (aphthae, HV-I, opportunistic superinfections, or acne) the earliest as possible application of ozonated ointments, by minimizing pathogen diffusion and enhancing microcirculation, reduces the swelling, destroys the pathogen, and allows a rapid healing. ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2910505/ Study].)</blockquote>
+That study also confirms ozone use on mucosa (mucosal membranes). Mucosa are the more sensitive skin found in the mouth, the vagina, and, in uncircumcised males, the glans and the inside of the foreskin.
 ==Potential negatives==
-This older study (2010) found Ozone therapy created negative effects in aged mice.
+This older study (2010) found Ozone therapy created negative effects in aged mice. (This study is also discussed above in the [https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Ozonated-Oil#Oil_type oil type] study.)
 <blockquote>O3 exposure has different effects depending on the age of the mice. In fact, it significantly delayed wound closure in old mice, while in young mice, it led to accelerated trend during the first few days of the exposure...<br><br>
  
 In a recent study, we demonstrated the detrimental effects of O3 on cutaneous wound healing in the aged animals. In fact, when hairless young (8-week-old) and aged mice (18-months-old) with after full thickness excisional wounds were exposed to 0.5 μg/mL O3 for 6 hours per day the rate of wound closure was significantly delayed in the old group...<br><br>
