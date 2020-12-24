@@ -6,7 +6,7 @@ It is "minimally invasive and can be performed in an office setting under local 
 <b>Study:</b><br>
 [https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
 
-Patients: 3.<br>
+<b>Patients:</b> 3.<br>
 
 <b>Results:</b><br>
 #"The 3 patients... experienced relief of symptoms and complete amelioration of LS lesions within 6 weeks.
@@ -36,7 +36,7 @@ HT1C has been reported to stimulate the production of new fibroblasts to create 
 <b>Study:</b><br>
 [https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).<br>
 
-Patients: 1 (already circumcised).<br>
+<b>Patients:</b> 1 (already circumcised).<br>
 
 <b>Results:</b><br>
 #The patient reported improvement after the first treatment and significant improvement of the lesions after the third treatment.
