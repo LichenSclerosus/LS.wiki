@@ -42,7 +42,6 @@ Patients: 1 (already circumcised).<br>
 #The patient reported improvement after the first treatment and significant improvement of the lesions after the third treatment.
 #The patient didn ot experience any relapse for the next 12 months under maintenance treatment.
 #No adverse events were reported.
-<br>
 
 <b>Method:</b>
 <blockquote>
