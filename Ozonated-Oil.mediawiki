@@ -2,7 +2,7 @@
 
 It's effective against "bacteria, viruses, fungi, yeast and protozoa." ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3312702/ Study].)
 
-Research has found only Sesame oil significantly increases the wound closure rate, and it must have a peroxide value of 1500. 
+Research has found ozonated Sesame oil significantly increased the wound closure rate, but Olive and Linseed oil did not.[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Ozonated-Oil#Oil_type ^] And the oil must have a peroxide value of 1500.
 
 Apply thin layer.
 
@@ -35,7 +35,7 @@ Reported success using OOO for [[tissue repair|healing scars]], which could mayb
 <blockquote> My scars are from cystic acne and are dark and deep. They have lightened considerably in just a few weeks... Everything I've put this on slowly gets better and better. ([https://www.amazon.com/gp/customer-reviews/R1EIXNVWGYR5BL/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8&ASIN=B00BI1743Q Amazon customer review]</blockquote>
 ----
 ==Oil type==
-One study found ozonated Sesame oil significantly increased wound closure, but ozonated Olive Oil and ozonated Linseed oil did not. It confirmed previous findings that only ozonated oil with a peroxide value of 1500 was effective.
+One study found ozonated Sesame oil significantly increased wound closure, but ozonated Olive Oil and ozonated Linseed oil did not. It confirmed previous findings that only ozonated oil with a peroxide value of 1500 was effective. (If the peroxide value is too high, it delays wound closure.)
 <blockquote>
 This work is the continuance of our previous study where we have shown that only a specific level of peroxidation (expressed as peroxide value about 1500) of ozonated sesame oil is able to significantly accelerate the first phase of wound healing in SKH1 mice (Valacchi et al., 2011). Therefore this study was performed to evaluate the wound healing properties of different ozonated oils... with the same peroxide values...<br><br>
 
