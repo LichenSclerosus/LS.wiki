@@ -1,7 +1,10 @@
 <b>Anti-infectants</b> are treatments that fight bacteria, [[fungi]], and [[anti-viral|viruses]].
 
-This patient case found the bacteria Doderlein lactobacilosis via a sample of vaginal fluid, and was treated with antibiotics.([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819327/ 2017].)
+"Bacterial and viral pathogens, such as acid-fast bacilli and spirochaetes, Borrelia burgdorferi, human papillomavirus, hepatitis C virus and Epstein–Barr virus have been implicated in the disease aetiology."([https://pubmed.ncbi.nlm.nih.gov/32020653/ 2020].)
 
+----
+==Patient cases==
+This patient case found the bacteria Doderlein lactobacilosis via a sample of vaginal fluid, and was treated with antibiotics.([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819327/ 2017].)
 ----
 =="Putting gasoline on a fire."==
 If an unknown infection is playing a role in a patient's LS, using [[anti infectant|anti-inflammatories]] to suppress the immune/inflammation response can temporarily ease symptoms, but allow the infection to grow.
