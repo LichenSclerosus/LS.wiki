@@ -1,10 +1,12 @@
-In early trials, <b>collagen-injection</b> has been used successfully to cure LS.
+In early trials, <b>collagen injection</b> has been used successfully to cure LS.
 
 It is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Collagen-injection#Female_LS ^]
 
 ==Female LS==
 <b>Study:</b><br>
 [https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
+
+Patients: 3.<br>
 
 <b>Results:</b><br>
 #"The 3 patients... experienced relief of symptoms and complete amelioration of LS lesions within 6 weeks.
@@ -28,4 +30,24 @@ HT1C has been reported to stimulate the production of new fibroblasts to create 
 
 <b>Tissue needling:</b><br>
 "Part of the improvement could be due to the tissue needling involved in the collagen injection process."
+
+█████████████████████████████████████████████████████████████
 ==Male LS==
+<b>Study:</b><br>
+[https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).<br>
+
+Patients: 1 (already circumcised).<br>
+
+<b>Results:</b><br>
+#The patient reported improvement after the first treatment and significant improvement of the lesions after the third treatment.
+#The patient didn ot experience any relapse for the next 12 months under maintenance treatment.
+#No adverse events were reported.
+<br>
+
+<b>Method:</b>
+<blockquote>
+#Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment.
+#An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine.
+#This was injected via a 30G needle (4 mm length) into the affected areas. The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area.
+#The patient received four treatments at 2-week intervals and continued with a maintenance treatment once every 2 months. Maintenance treatment was initiated 3 months after the fourth treatment
+</blockquote>
