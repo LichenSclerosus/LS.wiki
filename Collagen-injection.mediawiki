@@ -7,8 +7,10 @@ It is "minimally invasive and can be performed in an office setting under local 
 [https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
 
 <b>Results:</b><br>
+<blockquote>
 The 3 patients... experienced relief of symptoms and complete amelioration of LS lesions within 6 weeks. Furthermore, they maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment. 
 One of the patient's LS completely resolved "10 days after the first treatment session." No adverse events were reported.<br>
+</blockquote>
 
 <b>Method:</b>
 <blockquote>
