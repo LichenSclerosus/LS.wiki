@@ -1,4 +1,4 @@
-Main article: <b>[[Phototherapy]]</b>.
+Main article: <b>[[Photodynamic therapy]]</b>.
 
 Most studies are on [[female patients]], but PDT has been found to be effective for [[male patients]] also.([https://pubmed.ncbi.nlm.nih.gov/31978566/ 2020])
 ==1. PDT reduced symptoms more than Clob==
@@ -53,12 +53,4 @@ PDT has brought about a good therapeutic effect (complete or partial clinical re
 Conclusion:
 <blockquote>ALA-PDT is a safe and effective method for the treatment of VLS, and the therapeutic effects can be maintained for at least 3 months. The therapeutic effects may decrease during the 3-6-month period after PDT."<br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/31704505/ Evaluation of the efficacy of 5-ALA PDT for the treatment of vulvar LS]</i>, 2020.)
-</blockquote>
-
-█████████████████████████████████████████████████████████████
-==5. Body LS successfully treated==
-Previous work has demonstrated successful treatment of [[body LS]] using UV-A1, and this study successfully treated a patient using UV-B.
-<blockquote>
-In 2002, Kreuter et al described 10 patients who were successfully treated for extragenital LS with UV-A1 phototherapy. Since a UV-A1 source was not available to us, we initiated thrice-weekly therapy with narrowband UV-B (NBUV-B). This regimen resulted in almost complete resolution of pruritus (itching) after only 3 phototherapy sessions. Therefore, the patient discontinued all topical therapy. The plaques stopped expanding, and after 1 month they were less discolored and significantly less indurated. Within 3 months, the abdominal plaques had nearly cleared.<br>
-(<i>[https://jamanetwork.com/journals/jamadermatology/fullarticle/410360 Progressive Extragenital LS Successfully Treated With Narrowband UV-B Phototherapy]</i>, 2007.)
 </blockquote>
