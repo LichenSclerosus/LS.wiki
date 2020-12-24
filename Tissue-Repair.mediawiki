@@ -1,14 +1,15 @@
 
 ===List of treatments that are believed to improve Tissue Repair===
 1. Strong clinical treatments
-#[[PRP]]
-#[[Stem cell therapy]]
+#[[Phototherapy]]
+#[[Collagen injection]]
+#[[PRP]] & [[Stem cell therapy]]
 2. Topicals
 #[[Scar Zone]]
 #[[Manuka Honey]]
 #[[Intensive Antifungal]]
+#[[Ozonated Oil]]
 #[[Lisepten]]
-#[[Ozonated Olive Oil]]
 ===List of treatments that impede Tissue Repair===
 #[[Clob]]
 █████████████████████████████████████████████████████████████
