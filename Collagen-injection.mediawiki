@@ -23,13 +23,14 @@ It is "minimally invasive and can be performed in an office setting under local 
 #Maintenance treatment was initiated 3 months after the fourth treatment.
 </blockquote>
 
-<b>Biomechanics:</b>
+<b>Biological pathways:</b>
 <blockquote>
 HT1C has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.
 </blockquote>
 
-<b>Tissue needling:</b><br>
-"Part of the improvement could be due to the tissue needling involved in the collagen injection process." (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
+<b>Needling:</b><br>
+#"Part of the improvement could be due to the tissue needling involved in the collagen injection process." (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
+#The 30-gauge needles used are referred to as microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 
 █████████████████████████████████████████████████████████████
 ==Male LS==
