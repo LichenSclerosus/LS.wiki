@@ -1,11 +1,16 @@
-The vaginal microbiota has importance in preserving vaginal health and defending the host against disease. ([https://pubmed.ncbi.nlm.nih.gov/32041107/ 2020])
+"The vaginal microbiota has importance in preserving vaginal health and defending the host against disease." ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7071153/ 2020])
 
+
+==Studies==
 <blockquote>
-The disruption of vaginal ecosystem contributes to the overgrowth of pathogens which causes complicated vaginal infections such as bacterial vaginosis (BV), sexually transmitted infections (STIs), and vulvovaginal candidiasis (VVC)... Uncontrolled usage of antibiotics, and vaginal douching can alter the microbial community. Therefore, the composition of vaginal microbiota serves an important role in determining vagina health... The effectiveness of Lactobacillus as prophylaxis has also been well-founded in long-term administration. This review aimed to highlight the beneficial effects of lactobacilli derivatives (i.e. surface-active molecules) with anti-biofilm, antioxidant, pathogen-inhibition, and immunomodulation activities in developing remedies for vaginal infections. ([https://pubmed.ncbi.nlm.nih.gov/33160356/ 2020].)
+The disruption of vaginal ecosystem contributes to the overgrowth of pathogens which causes complicated vaginal infections such as bacterial vaginosis (BV), sexually transmitted infections (STIs), and vulvovaginal candidiasis (VVC)... Uncontrolled usage of antibiotics, and vaginal douching can alter the microbial community. Therefore, the composition of vaginal microbiota serves an important role in determining vagina health... The effectiveness of Lactobacillus as prophylaxis has also been well-founded in long-term administration. This review aimed to highlight the beneficial effects of lactobacilli derivatives (i.e. surface-active molecules) with anti-biofilm, antioxidant, pathogen-inhibition, and immunomodulation activities in developing remedies for vaginal infections. ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648308/ 2020].)
 </blockquote>
 
 <blockquote>
-Vulvovaginal candidiasis... "probiotics slightly improved the short-term clinical and mycological ([[anti-fungal|fungal]]) cure, and reduced the 1-month relapse." ([https://pubmed.ncbi.nlm.nih.gov/30704451/ 2019].)
+Vulvovaginal candidiasis... "probiotics slightly improved the short-term clinical and mycological ([[anti-fungal|fungal]]) cure, and reduced the 1-month relapse." ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6357464/ 2019].)
 </blockquote>
 
-Lactobacilli-containing vaginal probiotics hold promise for bacterial vaginosis cure and prevention, but not for vulvovaginal candidiasis.
+<blockquote>
+The data collected in our study suggest that daily oral administration of the selected vaginal strains of L. crispatus at the dose level 3×109 cfu/dose for 7 days is safe and well tolerable for pre-menopausal healthy women. In addition, Pro II mixture (three L.
+crispatus strains: EST-2 (DSM32717), EST-3 (DSM32718) and EST-5 (DSM32720)) is prospectively effective in reducing Nugent score and vaginal G. vaginalis counts. ([https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/30882242/ 2019].)
+</blockquote>
