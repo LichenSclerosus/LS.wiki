@@ -2,7 +2,7 @@
 
 "Long-term  use  of  local  corticosteroids  may  increase  the  risk  of  skin  dryness, atrophy, and hypopigmentation."([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ 2018].)
 
-Studies [[Photodynamic-therapy-studies#1_PDT_reduced_symptoms_more_than_Clob|find]] [[Photodynamic therapy]] to be more effective than clob.
+Studies [[Photodynamic-therapy-studies#1_PDT_reduced_symptoms_more_than_Clob|find]] Photodynamic therapy to be more effective than clob.
 █████████████████████████████████████████████████████████████
 ==Studies==
 <b>1. Clob found to be more effective than [[tacrolimus]].</b><br>
