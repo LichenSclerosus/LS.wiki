@@ -8,7 +8,7 @@ PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/ar
 #PDT is far more effective than [[clob]].[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Phototherapy-studies#1_PDT_reduced_symptoms_more_than_Clob ^]
 ##PDT improved symptoms "especially for sclerosis and atrophy, which are usually less treatable."
 ##Lesions disappeared completely in 35% of Clob patients, and in 70% of PDT patients.
-#If patients' symptoms return, after a 3 month break, they can do more sessions as needed.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
+#For the miniority of patients whose symptoms return, they can do more sessions after a 3 month break.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
 █████████████████████████████████████████████████████████████
 ==Methods==
 A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
