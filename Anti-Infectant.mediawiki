@@ -1,6 +1,6 @@
 <b>Anti-infectants</b> are treatments that fight bacteria, [[anti-fungal|fungi]], and [[anti-viral|viruses]].
 
-"Bacterial and viral pathogens, such as acid-fast bacilli and spirochaetes, Borrelia burgdorferi, human papillomavirus, hepatitis C virus and Epstein–Barr virus have been implicated in the disease aetiology."([https://pubmed.ncbi.nlm.nih.gov/32020653/ 2020].)
+"Bacterial and viral pathogens, such as acid-fast bacilli and spirochaetes, Borrelia burgdorferi, human papillomavirus, hepatitis C virus and Epstein–Barr virus have been implicated in the disease aetiology."([https://sci-hub.se/https://onlinelibrary.wiley.com/doi/abs/10.1111/ced.14182 2020].)
 
 ----
 ==Patient cases==
