@@ -1,8 +1,6 @@
 [https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is increasingly popular,[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31299392/ ^] and has been used to cure LS.
 
-PDT is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^]
-
-PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[anti-fungal|fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
+PDT is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^] PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[anti-fungal|fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
 PDT decreases inflammation,"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^] increases microvessels, and can restore skin elasticity by increasing the production of collagen, "thus facilitating dermal remodeling, and increasing epidermal thickness and collagen density."[https://sci-hub.se/https://www.sciencedirect.com/science/article/abs/pii/S1572100019305319 ^] "Some lesions with depigmentation showed repigmentation at 6 months."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
 
@@ -15,6 +13,10 @@ Studies have found:
 ##PDT halts atrophy,[http://www.medicaljournals.se/acta/content_files/additional_content/4629FigS5.pdf ^] but "it cannot restore atrophied structures, such as the labia minora."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
 ##Lesions disappeared completely in 35% of Clob patients, and in 70% of PDT patients.
 #For the minority of patients whose symptoms return, they can do more sessions after a 3 month break.[https://sci-hub.se/https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
+█████████████████████████████████████████████████████████████
+==Insurance coverage==
+Some health insurance might cover PDT. When making the request, including a link to this article might help save time.
+
 █████████████████████████████████████████████████████████████
 ==Methods==
 A [https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
