@@ -13,8 +13,7 @@
 
 <b>3. Heal:</b>
 #[[Scar Zone]]
-#[[Collagen injection]]
-#[[Phototherapy]]
+#[[Collagen injection]] and [[Photodynamic-therapy]] have been found in studies in recent years to cure LS.
 #[[PRP]] or [[Stem cell therapy]] are often very effective, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
 █████████████████████████████████████████████████████████████
 ==More info==
