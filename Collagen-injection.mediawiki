@@ -1,12 +1,12 @@
 In early trials, <b>collagen injection</b> has been found to have curative results for LS.
 
-The female and (uncircumcised) male LS patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions. "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ ^]
+The female and (uncircumcised) male LS patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions. "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2019).pdf ^]
 
-It is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Collagen-injection#Female_LS ^]
+It is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2019).pdf ^]
 
 ==Studies==
-#[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).
-#[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).
+#[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2019).pdf Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).
+#[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).
 
 
 ----
@@ -29,14 +29,14 @@ It is "minimally invasive and can be performed in an office setting under local 
 ==Discussion==
 <b>Biological pathways:</b>
 <blockquote>
-HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ ^]
+HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 </blockquote>
 
 <b>Microneedling:</b><br>
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
-#"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
+#"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2019).pdf ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
 
 ----
 █████████████████████████████████████████████████████████████
-==More info==
+==Further research==
 [https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
