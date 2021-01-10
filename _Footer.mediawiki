@@ -1,9 +1,5 @@
 ----
-[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki LS Wiki].
+[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki] home.
 
-1. <b>Contribute</b>:<br>
-You can help expand this wiki. ([https://www.mediawiki.org/wiki/Help:Formatting Formatting help].)<br>
-Or feel free to contact the [[Admin|admin]].
-
-2. <b>Disclaimer</b>:<br>
+<b>Disclaimer</b>:<br>
 All statements on this site are personal opinions, not medical advice. Please discuss all treatments with your physician.
