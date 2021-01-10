@@ -5,8 +5,8 @@ The female and (uncircumcised) male LS patients' lesions, discomfort, and dyspar
 It is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Collagen-injection#Female_LS ^]
 
 ==Studies==
-<b>Study1:</b> [https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
-<b>Study2:</b> [https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).<br>
+#[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).
+#[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).
 
 
 ----
@@ -24,16 +24,17 @@ It is "minimally invasive and can be performed in an office setting under local 
 #"The patients received 4 treatments at 2-week intervals."
 ##3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
 
+
 █████████████████████████████████████████████████████████████
 ==Discussion==
 <b>Biological pathways:</b>
 <blockquote>
-HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.
+HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ ^]
 </blockquote>
 
-<b>Needling:</b><br>
-#"Part of the improvement could be due to the tissue needling involved in the collagen injection process." (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
+<b>Microneedling:</b><br>
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
+#"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
 #The 4 mm needle length is deeper than most microneedling.[https://www.dermarollershop.com/blog/effectiveness-of-dermarollers-depend-on-needle-size-and-serum-formulation/ ^] Scars are normally treated with 2 mm needles.[https://www.healthline.com/dermarolling/#how-to-choose-a-derma-roller ^]
 
 █████████████████████████████████████████████████████████████
