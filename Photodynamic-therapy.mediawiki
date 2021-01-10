@@ -1,4 +1,6 @@
-[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^] PDT is increasingly popular,[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31299392/ ^] and has been used to cure LS.
+[https://en.wikipedia.org/wiki/Photodynamic_therapy Photodynamic therapy] (PDT) is increasingly popular,[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31299392/ ^] and has been used to cure LS.
+
+PDT is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^]
 
 PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[anti-fungal|fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
