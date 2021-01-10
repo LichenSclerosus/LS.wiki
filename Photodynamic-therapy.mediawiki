@@ -2,7 +2,7 @@
 
 PDT is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^] PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[anti-fungal|fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
-PDT decreases inflammation,"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^] increases microvessels, and can restore skin elasticity by increasing the production of collagen, "thus facilitating dermal remodeling, and increasing epidermal thickness and collagen density."[https://www.sciencedirect.com/science/article/abs/pii/S1572100019305319 ^] "Some lesions with depigmentation showed repigmentation at 6 months."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
+PDT decreases inflammation,"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^] increases microvessels, and can restore skin elasticity by increasing the production of collagen, "thus facilitating dermal remodeling, and increasing epidermal thickness and collagen density."[https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%2013%20patients%20(China)%20-%20(2019).pdf ^] "Some lesions with depigmentation showed repigmentation at 6 months."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
 
 ==Studies==
 Main article: [[Photodynamic therapy studies]] 
