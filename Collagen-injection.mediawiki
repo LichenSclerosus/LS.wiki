@@ -2,25 +2,31 @@ In early trials, <b>collagen injection</b> has been used to cure LS.
 
 It is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Collagen-injection#Female_LS ^]
 
-==Female LS==
-<b>Study:</b><br>
-[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
+==Studies==
+<b>Study1:</b><br> [https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).<br>
+<b>Study2:</b><br> [https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).<br>
 
-<b>Patients:</b> 3.<br>
-
-<b>Results:</b><br>
-#The 3 patients' lesions, discomfort, and dyspareunia (painful sex) all resolved after 1-2 sessions.
+----
+==Results==
+#The female and (uncircumcised) male LS patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.
 #"They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."
 
-<b>Method:</b>
-#"One hundred milligrams of heterologous Type I collagen micronized, sterile powder (Linerase; Euroresearch, Milano, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5mL of lidocaine (a local anesthetic) was injected to the affected areas."
-##"The infiltration pattern was to inject 0.1 mL of the solution per point intradermally or directly subdermally at approximately 1-cm intervals over the entire affected area of the external genitalia, including the labia majora, the labia minora, and the perineum plus the posterior vaginal forchette."
+----
+==Injections==
+#"Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment."
+#"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
 ##Needle thickness: 30-gauge
 ##Needle length: 4 mm
+#The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
+##In female patients, this included "the labia majora, the labia minora, and the perineum plus the posterior vaginal forchette."
+
+----
+==Sessions==
 #"The patients received 4 treatments at 2-week intervals."
 ##3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
-</blockquote>
 
+█████████████████████████████████████████████████████████████
+==Discussion==
 <b>Biological pathways:</b>
 <blockquote>
 HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.
@@ -28,25 +34,9 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 
 <b>Needling:</b><br>
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process." (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
-#The 30-gauge thickness needles used are referred to as microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
+#The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 #The 4 mm needle length is deeper than most microneedling.[https://www.dermarollershop.com/blog/effectiveness-of-dermarollers-depend-on-needle-size-and-serum-formulation/ ^] Scars are normally treated with 2 mm needles.[https://www.healthline.com/dermarolling/#how-to-choose-a-derma-roller ^]
 
-█████████████████████████████████████████████████████████████
-==Male LS==
-<b>Study:</b><br>
-[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/32020653/ Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).<br>
-
-<b>Patients:</b> 1 (uncircumcised).<br>
-
-<b>Results:</b><br>
-#Discomfort and dyspareunia (painful sex) resolved 10 days after the first treatment.
-#Lesions completely resolved within 6 weeks (2 weeks after the 2nd treatment).
-
-<b>Method:</b>
-#"Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment."
-#"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
-#"This was injected via a 30G needle (4 mm length) into the affected areas. The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
-#"The patient received four treatments at 2-week intervals and continued with a maintenance treatment once every 2 months. Maintenance treatment was initiated 3 months after the fourth treatment."
 █████████████████████████████████████████████████████████████
 ==More info==
 [https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
