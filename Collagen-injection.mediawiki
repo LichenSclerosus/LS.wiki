@@ -22,9 +22,9 @@ It is "minimally invasive and can be performed in an office setting under local 
 ----
 ==Sessions==
 #"The patients received 4 treatments at 2-week intervals."
-##3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
+#3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
 
-
+----
 █████████████████████████████████████████████████████████████
 ==Discussion==
 <b>Biological pathways:</b>
@@ -36,6 +36,7 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://sci-hub.se/https://pubmed.ncbi.nlm.nih.gov/31343445/ ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
 
+----
 █████████████████████████████████████████████████████████████
 ==More info==
 [https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
