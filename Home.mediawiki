@@ -5,7 +5,7 @@
 == Treatment guide ==
 <b>1. Remove infectants:</b>
 #Use [[anti-infectant]] topicals to eliminate any bacterial, fungal, or viral irritant.
-#Avoid using [[anti-inflammatory|anti-inflammatories]] like [[Clob]] without doing this first, as they reduce the skin's immune/inflammatory defenses against infectants.
+#Avoid using [[anti-inflammatory|anti-inflammatories]] like [[Clob]] without doing this first, as they [[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki/Anti-Infectant#putting-gasoline-on-a-fire|reduce the skin's immune/inflammatory defenses]] against infectants.
 
 <b>2. Put the inflammation into remission:</b>
 #Alternate [[Clob]] and [[Tacrolimus]] to stop the inflammation (and the spread of white patches).
