@@ -43,14 +43,15 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 #"The patients received 4 treatments at 2-week intervals."
 #3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
 
-
+----
+█████████████████████████████████████████████████████████████
+==Photo==
+Microneedling before and after photos when used on the face, demonstrating the effectiveness of microneedling in repairing skin even without collagen injection.
+#:"3 microneedling sessions! The before photos are one week after my first microneedling session and the last is after my 3rd + 6 months later (the amount of time they say it takes for the collagen to grow)."
+[[https://github.com/LichenSclerosus/LS/blob/main/3%20microneedling%20sessions!%20The%20before%20photos%20are%20one%20week%20after%20my%20first%20microneedling%20session%20and%20the%20last%20is%20after%20my%203rd%20%2B%206%20months%20later%20(the%20amount%20of%20time%20they%20say%20it%20takes%20for%20the%20collagen%20to%20grow).jpg|alt=microneedling]]
 ----
 █████████████████████████████████████████████████████████████
 ==Further research==
 #[https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
 #[https://pubmed.ncbi.nlm.nih.gov/?term=collagen+injections&sort=date Pubmed: collagen + injection]
 #[https://pubmed.ncbi.nlm.nih.gov/?term=microneedling&sort=date Pubmed: microneedling]
-----
-Microneedling before and after photos when used on the face:
-#:"3 microneedling sessions! The before photos are one week after my first microneedling session and the last is after my 3rd + 6 months later (the amount of time they say it takes for the collagen to grow)."
-[[https://github.com/LichenSclerosus/LS/blob/main/3%20microneedling%20sessions!%20The%20before%20photos%20are%20one%20week%20after%20my%20first%20microneedling%20session%20and%20the%20last%20is%20after%20my%203rd%20%2B%206%20months%20later%20(the%20amount%20of%20time%20they%20say%20it%20takes%20for%20the%20collagen%20to%20grow).jpg|alt=microneedling]]
