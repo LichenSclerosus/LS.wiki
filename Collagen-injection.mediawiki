@@ -2,8 +2,6 @@ In early studies, <b>collagen injection</b> has been found to have curative resu
 
 The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] 
 
-The patients were 3 female and 1 uncircumcised male. The sample size is small, but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions. ("Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] "Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
-
 Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 
 ==Studies==
@@ -22,6 +20,10 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
 #Microneedling combined with other treatments: "Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or FRF-MN alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]
 
+<b>Sample size:</b><br>
+#The patients were 3 female and 1 uncircumcised male.
+#The sample size is small, but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
+##"Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] ##"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
 ----
 █████████████████████████████████████████████████████████████
 ==Injections==
