@@ -1,10 +1,9 @@
 In early studies, <b>collagen injection</b> using microneedles has been found to have curative results for LS.
 
-The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
+<b>Results:</b> The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 
-The patients received 4 treatments at 2-week intervals. A maintenance treatment was then given every 2 months (beginning 3 months after the fourth treatment).
+<b>Schedule:</b> The patients received 4 treatments at 2-week intervals. A maintenance treatment was then given every 2 months (beginning 3 months after the fourth treatment).
 
-Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 ==Photo==
 Before and after photos for microneedling used on the face, demonstrating the effectiveness in repairing skin even without collagen injection.<br>
 
@@ -44,6 +43,7 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 #<b>Injections:</b>
 #:"The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
 
+Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 ----
 █████████████████████████████████████████████████████████████
 ==Further research==
