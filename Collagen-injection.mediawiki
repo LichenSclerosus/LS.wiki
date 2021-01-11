@@ -2,7 +2,7 @@ In early studies, <b>collagen injection</b> using microneedles has been found to
 
 The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] 
 
-The patients received 4 treatments at 2-week intervals. 3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
+The patients received 4 treatments at 2-week intervals. A maintenance treatment was then given every 2 months (beginning 3 months after the fourth treatment).
 
 Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 ==Photo==
@@ -18,15 +18,15 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 
 ----
 ==Discussion==
-<b>1. Biological pathways:</b>
+<b>1. Regenerative pathways:</b>
 <blockquote>
-HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
+"HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 </blockquote>
 
 <b>2. Microneedling:</b><br>
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 #Microneedling can also be combined with other treatments:
-#:"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]
+<blockquote>"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]</blockquote>
 
 <b>3. Sample size:</b><br>
 #The sample size was small (3 female and 1 uncircumcised male), but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
@@ -42,7 +42,7 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 ##Thickness: 30-gauge
 ##Length: 4 mm
 #<b>Injections:</b>
-#:The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
+#:"The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
 
 ----
 █████████████████████████████████████████████████████████████
