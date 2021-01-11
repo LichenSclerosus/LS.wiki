@@ -1,6 +1,8 @@
-In early studies, <b>collagen injection</b> has been found to have curative results for LS.
+In early studies, <b>collagen injection</b> using microneedles has been found to have curative results for LS.
 
-The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] 
+The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] 
+
+The patients received 4 treatments at 2-week intervals. 3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
 
 Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 ==Photo==
@@ -44,12 +46,6 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 ##Length: 4 mm
 #Injections:
 #:The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
-
-----
-==Sessions==
-#"The patients received 4 treatments at 2-week intervals."
-#3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
-
 
 ----
 █████████████████████████████████████████████████████████████
