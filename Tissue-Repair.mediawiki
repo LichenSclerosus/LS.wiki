@@ -7,9 +7,9 @@
 2. Topicals
 #[[Scar Zone]]
 #[[Manuka Honey]]
-#[[Intensive Antifungal]]
-#[[Ozonated Oil]]
-#[[Lisepten]]
+#Maybe: [[Intensive Antifungal]])
+#Maybe: [[Ozonated Oil]]
+#Maybe: [[Lisepten]]
 ===List of treatments that impede Tissue Repair===
 #[[Clob]]
 █████████████████████████████████████████████████████████████
@@ -19,3 +19,8 @@ Transforming growth factor (TGF)-b is an important cytokine that affects the pro
 <br><br>
 (<i>[https://pubmed.ncbi.nlm.nih.gov/17416487/ FK506 inhibits the enhancing effects of TGF-beta on wound healing in a rabbit dermal ulcer model]</i>. 2007.)
 </blockquote>
+
+█████████████████████████████████████████████████████████████
+===Healing burn wounds===
+"We conclude that ADM, stem cell-rich fat grafting, and [[PRP]] therapies combined with conventional methods could satisfactorily improve functional outcomes in the repair of burn contractures." ([https://github.com/LichenSclerosus/LS/blob/main/Healing%20-%20Recent%20stategic%20approach%20in%20postburn%20extremity%20scars%20and%20contractures%20-%20(2020).pdf 2020].)
+
