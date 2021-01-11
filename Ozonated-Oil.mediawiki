@@ -41,9 +41,9 @@ Only the treatment with Ozonated Sesame Oil had a significant effect on the woun
 
 These results demonstrate that application of ozonated oils, especially the ozonated sesame oil with a peroxidation value around 1500, can improve acute cutaneous wound repair in the SKH1 murine (mouse) model by affecting the early phases of the process.<br><br>
 
-(<i>[https://pubmed.ncbi.nlm.nih.gov/24144953/ Ozonated oils as functional dermatological matrices: effects on the wound healing process using SKH1 mice]</i>, 2013.)
+(<i>[https://github.com/LichenSclerosus/LS/blob/main/Healing%20-%20Ozonated%20Sesame%20oil%20improved%20would-healing%20in%20mice%2C%20but%20Ozonated%20olive%20oil%20did%20not%20-%20(2013).pdf Ozonated oils as functional dermatological matrices: effects on the wound healing process using SKH1 mice]</i>, 2013.)
 </blockquote>
-The study found that if the oil was too ozonated, it impeded wound healing.
+The study also found that if the oil was too ozonated, it impeded wound healing.
 <blockquote>
 Highly ozonated Sesame Oil (peroxidation levels of 3000) "had an inhibitory effect on the wound healing process. Such an effect could be a consequence of NFkB inhibition (Valacchi et al., 2011). This hypothesis would parallel previous work where exposure of aged mice to ozone would delay wound healing process because the high oxidative levels derived from both ozone exposure and the increased physiological oxidative stress present in the old animals (Lim et al., 2006).
 </blockquote>
