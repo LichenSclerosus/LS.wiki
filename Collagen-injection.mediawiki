@@ -26,23 +26,22 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 <b>2. Microneedling:</b><br>
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 #Microneedling can also be combined with other treatments:
-##"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]
+#:"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]
 
 <b>3. Sample size:</b><br>
-#The patients were 3 female and 1 uncircumcised male.
-#The sample size is small, but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
+#The sample size was small (3 female and 1 uncircumcised male), but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
 ##"Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] 
 ##"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
 ----
 █████████████████████████████████████████████████████████████
 ==Procedure==
-#Collagen:
+#<b>Collagen:</b>
 ##Powder: "100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy)."
 ##Liquid mix: Powder was reconstituted in "4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
-#Needle:
+#<b>Needle:</b>
 ##Thickness: 30-gauge
 ##Length: 4 mm
-#Injections:
+#<b>Injections:</b>
 #:The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
 
 ----
