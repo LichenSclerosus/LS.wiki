@@ -19,7 +19,7 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
 #Microneedling combined with other treatments: "Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or FRF-MN alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]
-##(FRF-MN refers to fractional radiofrequency microneedling, which works by "creating radiofrequency thermal zones without epidermal injury. After damage to the reticular dermis, long-term dermal remodelling, neoelastogenesis, and neocollagenogenesis results in dermal thickening."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ ^])
+##(FRF-MN refers to Fractional RadioFrequency Microneedling, which works by "creating radiofrequency thermal zones without epidermal injury. After damage to the reticular dermis, long-term dermal remodelling, neoelastogenesis, and neocollagenogenesis results in dermal thickening."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ ^])
 
 <b>3. Sample size:</b><br>
 #The patients were 3 female and 1 uncircumcised male.
