@@ -24,3 +24,5 @@ Transforming growth factor (TGF)-b is an important cytokine that affects the pro
 ===Healing burn wounds===
 "We conclude that ADM, stem cell-rich fat grafting, and [[PRP]] therapies combined with conventional methods could satisfactorily improve functional outcomes in the repair of burn contractures." ([https://github.com/LichenSclerosus/LS/blob/main/Healing%20-%20Recent%20stategic%20approach%20in%20postburn%20extremity%20scars%20and%20contractures%20-%20(2020).pdf 2020].)
 
+"Carbon dioxide laser therapy is now also used to aid in the loosening of surrounding skin."[https://en.wikipedia.org/wiki/Burn_scar_contracture ^]
+
