@@ -5,7 +5,10 @@ The latest medical studies can be searched here.<br>
 
 2. [http://sci-hub.se/ Sci-Hub]:<br>
 Free access to studies.
-*Patient access: Studies can also be obtained by patients and caregivers by emailing a request to the publisher. [https://www.elsevier.com/open-science/science-and-society/access-for-healthcare-and-patients More info].
+#Patient access: Studies can often be obtained by patients and caregivers by emailing a request to the publisher. 
+##[https://www.elsevier.com/open-science/science-and-society/access-for-healthcare-and-patients Elsevier]
+##[https://www.eurekaselect.com/326/page/contact-us EurekaSelect]
+
 
 3. [https://groups.io/g/LichenSclerosis/ Lichen Sclerosis forum] at Groups.io:<br>
 The best group for discussion and help.
