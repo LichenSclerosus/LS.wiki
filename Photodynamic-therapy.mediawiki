@@ -2,7 +2,7 @@
 
 PDT is a sub-type of [[phototherapy]] that uses a gel that, when activated by light, kills cells (by generating highly reactive singlet oxygen).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274798/ ^] PDT is [[anti-infectant]] against bacteria,[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232775 ^] [[anti-fungal|fungi]] and [[anti-viral|viruses]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040985 ^]
 
-PDT decreases inflammation,"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^] increases microvessels, and can restore skin elasticity by increasing the production of collagen, "thus facilitating dermal remodeling, and increasing epidermal thickness and collagen density."[https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%2013%20patients%20(China)%20-%20(2019).pdf ^] "Some lesions with depigmentation showed repigmentation at 6 months."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
+PDT decreases inflammation,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^] increases microvessels, and can restore skin elasticity by increasing the production of collagen, "thus facilitating dermal remodeling, and increasing epidermal thickness and collagen density."[https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%2013%20patients%20(China)%20-%20(2019).pdf ^] "Some lesions with depigmentation showed repigmentation at 6 months."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
 
 ==Studies==
 Main article: [[Photodynamic therapy studies]] 
@@ -12,14 +12,14 @@ Studies have found:
 #PDT is far more effective than [[clob]].[[Photodynamic-therapy-studies#1_PDT_reduced_symptoms_more_than_Clob|^]]
 ##PDT halts atrophy,[http://www.medicaljournals.se/acta/content_files/additional_content/4629FigS5.pdf ^] but "it cannot restore atrophied structures, such as the labia minora."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922423/ ^]
 ##Lesions disappeared completely in 35% of Clob patients, and in 70% of PDT patients.
-#For the minority of patients whose symptoms return, they can do more sessions after a 3 month break.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
+#For the minority of patients whose symptoms return, they can do more sessions as needed.[https://www.sciencedirect.com/science/article/abs/pii/S1572100020304920 ^]
 █████████████████████████████████████████████████████████████
 ==Insurance coverage==
 Some health insurance might cover PDT. When making the request, including a link to this article might help save time.
 
 █████████████████████████████████████████████████████████████
 ==Methods==
-A [https://pubmed.ncbi.nlm.nih.gov/32420789/ 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
+A [https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%20meta-review%20-%20(2020).pdf 2020 meta review] of PDT methods for vulvar LS proposes this standardized protocol:
 #<b>Photosensitizer gel:</b>
 #:5% 5-ALA  - <i>(5-aminolevulinic acid)</i>
 #<b>Incubation period:</b>
