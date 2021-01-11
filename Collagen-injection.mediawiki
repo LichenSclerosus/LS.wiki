@@ -29,7 +29,6 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 ----
 █████████████████████████████████████████████████████████████
 ==Injections==
-#"Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment."
 #"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
 ##Needle thickness: 30-gauge
 ##Needle length: 4 mm
