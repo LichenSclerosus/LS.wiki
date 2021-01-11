@@ -1,5 +1,5 @@
 ----
-[https://github.com/ScottSummers9/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki] home.
+[https://github.com/LS/Lichen-Sclerosus/wiki Lichen Sclerosus Wiki].
 
 <b>Disclaimer</b>:<br>
 All statements on this site are personal opinions, not medical advice. Please discuss all treatments with your physician.
