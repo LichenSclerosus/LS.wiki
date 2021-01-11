@@ -1,6 +1,8 @@
 In early studies, <b>collagen injection</b> has been found to have curative results for LS.
 
-The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] The patients were 3 female and 1 uncircumcised male. (The sample size is small, but the beneficial effects of collagen injection and microneedling are well-studied for other skin conditions.)
+The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^] "They maintained complete resolution of the lesions for the next 12 months with minimal maintenance treatment."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] 
+
+The patients were 3 female and 1 uncircumcised male. The sample size is small, but the beneficial effects of collagen injection and microneedling are well-studied for other skin conditions. "Microneedling is a well-tolerated, minimally invasive procedure that can be used for the treatment of scars with a high level of patient satisfaction."([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ 2020])
 
 Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 
@@ -8,24 +10,7 @@ Collagen injection is "minimally invasive and can be performed in an office sett
 #[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf Vulvar LS: Consider Treatment With Heterologous Type I Collagen], (2020).
 #[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf Treatment of male genital lichen sclerosus with heterologous type I collagen], (2020).
 
-
 ----
-==Injections==
-#"Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment."
-#"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
-##Needle thickness: 30-gauge
-##Needle length: 4 mm
-#The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
-##In female patients, this included "the labia majora, the labia minora, and the perineum plus the posterior vaginal forchette."
-
-
-----
-==Sessions==
-#"The patients received 4 treatments at 2-week intervals."
-#3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
-
-----
-█████████████████████████████████████████████████████████████
 ==Discussion==
 <b>Biological pathways:</b>
 <blockquote>
@@ -35,6 +20,23 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 <b>Microneedling:</b><br>
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^] (See microneedling on [https://en.wikipedia.org/wiki/Collagen_induction_therapy Wikipedia] and [https://www.healthline.com/health/microneedling Healthline].)
+
+
+----
+█████████████████████████████████████████████████████████████
+==Injections==
+#"Topical lidocaine 30% cream was applied to the lesional area 60 min before treatment."
+#"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
+##Needle thickness: 30-gauge
+##Needle length: 4 mm
+#The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
+##In female patients, this included "the labia majora, the labia minora, and the perineum plus the posterior vaginal forchette."
+
+----
+==Sessions==
+#"The patients received 4 treatments at 2-week intervals."
+#3 months after the fourth treatment, a schedule began of 1 maintenance treatment every 2 months.
+
 
 ----
 █████████████████████████████████████████████████████████████
