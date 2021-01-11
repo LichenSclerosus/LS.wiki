@@ -28,11 +28,14 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 ##"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
 ----
 █████████████████████████████████████████████████████████████
-==Injections==
-#"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
-##Needle thickness: 30-gauge
-##Needle length: 4 mm
-#The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
+==Procedure==
+#Collagen:
+#:"An injection was prepared of 100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy) reconstituted in 4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
+#Needle:
+##Thickness: 30-gauge
+##Length: 4 mm
+#Injections:
+##The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
 ##In female patients, this included "the labia majora, the labia minora, and the perineum plus the posterior vaginal forchette."
 
 ----
