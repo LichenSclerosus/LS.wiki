@@ -39,4 +39,6 @@ HT1C (heterologous Type I collagen) has been reported to stimulate the productio
 ----
 █████████████████████████████████████████████████████████████
 ==Further research==
-[https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
+#[https://pubmed.ncbi.nlm.nih.gov/?term=collagen+lichen+sclerosus&sort=date Pubmed: collagen + lichen sclerosus]
+#[https://pubmed.ncbi.nlm.nih.gov/?term=collagen+injections&sort=date Pubmed: collagen + injection]
+#[https://pubmed.ncbi.nlm.nih.gov/?term=microneedling&sort=date Pubmed: microneedling]
