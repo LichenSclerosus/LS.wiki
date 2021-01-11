@@ -1,8 +1,6 @@
 In early studies, <b>collagen injection</b> using microneedles has been found to have curative results for LS.
 
-<b>Results:</b> The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
-
-<b>Schedule:</b> The patients received 4 treatments at 2-week intervals. A maintenance treatment was then given every 2 months (beginning 3 months after the fourth treatment).
+The patients' lesions, discomfort, and dyspareunia (painful sex) all resolved following 1-2 sessions.[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^][https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 
 ==Photo==
 Before and after photos for microneedling used on the face, demonstrating the effectiveness in repairing skin even without collagen injection.<br>
@@ -28,12 +26,18 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 <blockquote>"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]</blockquote>
 
 <b>3. Sample size:</b><br>
-#The sample size was small (3 female and 1 uncircumcised male), but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
-##"Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] 
-##"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
+The sample size was small (3 female and 1 uncircumcised male), but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
+<blockquote>
+#"Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] 
+#"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
+</blockquote>
 ----
 █████████████████████████████████████████████████████████████
 ==Procedure==
+The patients received 4 treatments at 2-week intervals. A maintenance treatment was then given every 2 months (beginning 3 months after the fourth treatment).
+
+Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
+
 #<b>Collagen:</b>
 ##Powder: "100 mg heterologous type I collagen micronized, sterile powder (Linerase; Euroresearch, Milan, Italy)."
 ##Liquid mix: Powder was reconstituted in "4.5 mL of normal saline (0.9% sodium chloride solution) and 0.5 mL of lidocaine (a local anesthetic)."
@@ -43,7 +47,6 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 #<b>Injections:</b>
 #:"The infiltration pattern consisted of injections of 0.1 mL of the solution per point intradermally or directly subdermal in a grid pattern at approximately 1-cm intervals over the entire affected genital area."
 
-Collagen injection is "minimally invasive and can be performed in an office setting under local anesthesia."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
 ----
 █████████████████████████████████████████████████████████████
 ==Further research==
