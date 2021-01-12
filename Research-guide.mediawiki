@@ -1,14 +1,12 @@
 === Sites for researching LS ===
 1. [https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus&sort=date PubMed]:<br> 
-The latest medical studies can be searched here.<br>
-(That link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
-
-2. [http://sci-hub.se/ Sci-Hub]:<br>
-Free access to studies.
-#Patient access: studies can often also be obtained by patients and caregivers by emailing a request to the publisher. 
+#The latest medical studies can be searched here. (That link is to a search ranked by Date, as opposed to the less useful default: Best Match.) 
+#Patient access: studies can often be obtained by patients or caregivers emailing the site and requesting a pdf.
 ##[https://www.elsevier.com/open-science/science-and-society/access-for-healthcare-and-patients Elsevier]
 ##[https://www.eurekaselect.com/326/page/contact-us EurekaSelect]
 
+2. [http://sci-hub.se/ Sci-Hub]:<br>
+Free access to studies.
 
 3. [https://groups.io/g/LichenSclerosis/ Lichen Sclerosis forum] at Groups.io:<br>
 The best group for discussion and help.
