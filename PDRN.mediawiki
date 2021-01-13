@@ -3,7 +3,10 @@ PDRN (Polydeoxyribonucleotide treatment) is a Salmon sperm extract that "has a d
 "We believe that treatment of lichen sclerosus with PDRN can be an intriguing alternative to steroids... We are considering the possibility that PDRN cream (Turnover © , Mastelli S.r.l., Sanremo, Italy) could be used with the same results [as] intra-dermal or submucosal injection."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20-%20response%20agreeing%20with%20Zucchi%20et%20al%202016%20-%20(2017).pdf ^]
 
 ==PDRN hydrogel for diabetic wound healing==
-After 12 days of daily injection with PDRN in an incisional skin wound model of a db + /db + m
+Alg-PDRN (a PDRN alginate hydrogel).
+After 12 days of daily injection with PDRN in an incisional skin wound model...
+
+The Alg-PDRN hydrogel could be applied to efficiently repair diabetic skin wounds to a comparable degree as the conventional PDRN-injection method, thereby reducing the inconvenience to patients...  indicating the great potential for its use in non-invasive diabetic wound healing... the Alg-PDRN hydrogel effectively induced cell proliferation and expression of angiogenic growth factors and promoted new blood vessel formation. Its effectiveness for accelerated diabetic wound healing was also confirmed in an in-vivo animal experiment using a diabetic mouse model.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/
 
 ==PDRN for BXO==
