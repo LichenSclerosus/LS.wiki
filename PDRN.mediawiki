@@ -9,12 +9,12 @@ PDRN has tissue repairing, wound healing, pro-blood-flow, and anti-inflammatory 
 #Makeskin: [https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ Regenerative Cream For Scars] (PDRN / nucleotides doesn't appear on the ingredient list.)
 ##Ingredients:  Hexyldecanol, hexyldecyl laurate, betaine, cetearyl alcohol, potassium cetyl phosphate, tocopheryl acetate, sodium hyaluronate, acrylates/vinyl isodecanoate crosspolymer, sodium DNA, caprylyl glycol, 1,2 hexanediol, sodium hydroxide, tetrasodium EDTA, Allium cepa extract, tropolone.
 #https://www.farmacosmo.com/bath-body/makeskin-beauty-repair-emulsion-beauty-skin-care-40-ml-108887/
-##Nucleotides, substances of natural origin capable of reinforcing the production of collagen and helping to improve the texture and tone of the skin;
-##Hyaluronic acid of different molecular weights to provide hydration and firmness to the skin from depth to surface;
+##Nucleotides (PDRN), substances of natural origin capable of reinforcing the production of collagen and helping to improve the texture and tone of the skin;
+##[[Hyaluronic acid]] of different molecular weights to provide hydration and firmness to the skin from depth to surface;
 ##Vitamin E, an anti-oxidant active that protects against free radical aggression and repairs the skin;
 ##[https://www.lipotec.com/en/products/uplevity-trade-peptide/ Uplevity] (increases elastin and collagen, and "upregulates key genes to cellular cohesion through focal adhesions (talin, zyxin, integrins)."
-##[https://www.cossma.com/fileadmin/all/cossma/Archiv/ProductInfo/Cos1011_10PrCHROMOCARE.pdf Chromocare] "an active ingredient that improves skin uniformity and radiance." 
-###"The efficacy of Chromocare has been proven with several in vitro tests showing the reinforcement of structure molecules, the action on inflammatory mediator and free radicals, and the direct effect on pigmentation."
+##Chromocare: "an active ingredient that improves skin uniformity and radiance." 
+###"The efficacy of Chromocare has been proven with several in vitro tests showing the reinforcement of structure molecules, the action on inflammatory mediator and free radicals, and the direct effect on pigmentation."[[https://www.cossma.com/fileadmin/all/cossma/Archiv/ProductInfo/Cos1011_10PrCHROMOCARE.pdf ^]
 ###[http://dir.cosmeticsandtoiletries.com/detail/tradeName.html?id=21861 Ingredients]
 ####[https://www.healthline.com/health/butylene-glycol Butylene Glycol]: a base that moisturizes.
 ####[https://pubmed.ncbi.nlm.nih.gov/?term=Sigesbeckia+Orientalis&sort=date Sigesbeckia Orientalis] (St. Paul's Wort): anti-inflammatory.
