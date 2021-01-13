@@ -9,7 +9,7 @@ PDRN has tissue repairing, wound healing, pro-blood-flow, and anti-inflammatory 
 #Makeskin: [https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ Regenerative Cream For Scars] 
 ##PDRN / nucleotides doesn't appear on the ingredient list.
 ##Ingredients:  Hexyldecanol, hexyldecyl laurate, betaine, cetearyl alcohol, potassium cetyl phosphate, tocopheryl acetate, sodium hyaluronate, acrylates/vinyl isodecanoate crosspolymer, sodium DNA, caprylyl glycol, 1,2 hexanediol, sodium hydroxide, tetrasodium EDTA, Allium cepa extract, tropolone.
-#Makeskin: [https://www.farmacosmo.com/bath-body/makeskin-beauty-repair-emulsion-beauty-skin-care-40-ml-108887/ Makeskin Beauty Repair Emulsion]
+#Makeskin: [https://www.farmacosmo.com/bath-body/makeskin-beauty-repair-emulsion-beauty-skin-care-40-ml-108887/ Beauty Repair Emulsion]
 ##Nucleotides (PDRN), substances of natural origin capable of reinforcing the production of collagen and helping to improve the texture and tone of the skin;
 ##[[Hyaluronic acid]] of different molecular weights to provide hydration and firmness to the skin from depth to surface;
 ##Vitamin E, an anti-oxidant active that protects against free radical aggression and repairs the skin;
