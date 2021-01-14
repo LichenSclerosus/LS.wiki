@@ -23,14 +23,10 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 <b>2. Sample size:</b><br>
 *The sample size was small (3 female and 1 uncircumcised male), but the benefits of collagen injection and microneedling are well-studied for healing other skin conditions.
 1. Microneedling triggers tissue repair:
-<blockquote>
 #"Microneedling, also known as percutaneous collagen induction, relies on focused areas of mechanical injury to disrupt the dermal skin layer. The ensuing inflammatory and wound healing cascade is then triggered with the release of growth factors and subsequent... increased collagen and elastin deposition."[https://github.com/LichenSclerosus/LS/blob/main/Lasers%2C%20Microneedling%2C%20and%20PRP%20for%20skin%20rejuvenation%20-%20(2018).pdf ^] 
 #"Microneedling... can be used for the treatment of scars with a high level of patient satisfaction."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^] )
-</blockquote>
 2. Collagen injection assists tissue regeneration:
-<blockquote>
-"HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
-</blockquote>
+#:"HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 ----
 ===Microneedling combined with other treatments===
 <blockquote>"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]</blockquote>
