@@ -1,3 +1,12 @@
+LS is believed to be a <b>[https://en.wikipedia.org/wiki/heterogeneous_condition Heterogeneous Condition]</b> (a condition that can be caused by multiple underlying disorders).
+
+Pathways that might play a role in a patient's LS --alone or together.
+#Hormonal (especially in women with menopause)
+#[[Anti infectant|Infection]]
+#Auto-immune.
+
+
+https://royalsocietypublishing.org/doi/10.1098/rsif.2018.0405 Writes:
 <blockquote>
 In women, the etiopathogenesis of LS is very probably linked to autoimmune mechanisms, while in the men, this hypothesis seems less plausible [1, 2]. A broad study conducted on 350 women with LS highlighted that 21.5% had one or more diseases of an autoimmune type, 21% a family history of autoimmune diseases and 42% autoantibodies [3]. The most common autoimmune diseases were thyroiditis (12%), alopecia areata (9%), vitiligo (6%) and pernicious anaemia (2%) [4–8].<br><br>
 
