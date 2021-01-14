@@ -13,7 +13,9 @@ HuffPo: [https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c65
 #[https://www.farmacosmo.com/health-pharmacy/turnover-30-ml-dermatological-cream-with-nucleotides-102875/#/dfclassic/query=Makeskin%20&exclude%5Bcategories%5D%5B0%5D=Opzioni%20Pagamento&query_name=match_and Turnover]: - ($12.80.) - 0.2% PDRN.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
 
 2. Outside Europe
-#(Currently looking for sites that can ship outside Europe.)
+#[https://www.amazon.com/REJURAN-HEALER-HYDRO-Hydration-Refreshing/dp/B08CR9QJC7/ref=sr_1_3?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-3 Turnover] - 0.2% PDRN. Apparently rebranded as a Beauty brand, Rejuran, for the international market.
+#[https://www.amazon.com/REJURAN-TURNOVER-CREAM-barrier-clean/dp/B08BZDCNK7/ref=sr_1_2?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-2 Another]
+#[https://www.amazon.com/REJURAN-Turnover-Ampoule-10ml3ea-Anti-aging/dp/B089LYVX9Q/ref=sr_1_1?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-1 0.5%]
 
 Further research: [[PDRN products]].
 ----
