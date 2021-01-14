@@ -17,8 +17,6 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 ==Discussion==
 <b>1. Microneedling:</b><br>
 #"Part of the improvement could be due to the tissue needling involved in the collagen injection process."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20Vulvar%20LS%20-%20(2020).pdf ^]
-#Microneedling can also be combined with other treatments:
-<blockquote>"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]</blockquote>
 #The 30-gauge thickness needles used are microneedles.[https://academic.oup.com/asj/article-pdf/34/5/757/23787629/34-5-757.pdf ^]
 #The 4 mm needle length is deeper than most microneedling (when not used for injection).[https://www.dermarollershop.com/blog/effectiveness-of-dermarollers-depend-on-needle-size-and-serum-formulation/ ^] Scars are normally treated with 2 mm needles.[https://www.healthline.com/dermarolling/#how-to-choose-a-derma-roller ^]
 
@@ -33,6 +31,9 @@ The After photo is after 3 microneedling sessions, then waiting 6 months for col
 <blockquote>
 "HT1C (heterologous Type I collagen) has been reported to stimulate the production of new fibroblasts to create native Type III collagen. It supplements dermal biorevitalization and assists the regeneration and reconstruction of connective tissue in the dermis providing perfect conditions for the physiological neoformation of collagen."[https://github.com/LichenSclerosus/LS/blob/main/Collagen%20Injection%20for%20BXO%20-%20(2020).pdf ^]
 </blockquote>
+----
+===Microneedling combined with other treatments===
+<blockquote>"Combination treatment with laser, PRP, subcision, glycolic acid peel, Jessner’s peel, trichloroacetic acid peel and topical amniotic fluid stem cells resulted in greater scar improvement than MN (microneedling) or [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134659/ FRF-MN] alone."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764156/ ^]</blockquote>
 ----
 █████████████████████████████████████████████████████████████
 ==Procedure==
