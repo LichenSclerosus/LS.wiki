@@ -1,0 +1,1 @@
+Onion extract diminishes scar tissue formation.
