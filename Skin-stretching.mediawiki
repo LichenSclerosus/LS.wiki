@@ -1,0 +1,5 @@
+<blockquote>
+When skin is physically stretched beyond its physiological limit, the resting tension and homeostatic equilibrium are interrupted. This initiates a cascade of molecular pathways which work in unison to restore the homeostatic equilibrium state by increasing the surface area of the skin [107,108].[https://www.karger.com/Article/Fulltext/447017 ^]
+
+Cells will recognize mechanical loads as stimuli and transmit appropriate signals to the constituents of the ECM such as collagen and elastic fibres, transmembrane receptors such as integrins, actin filaments, and non-muscle myosin [95]. The cyclic stretching of cells such as fibroblasts activates genetic expressions for the constituents of the ECM such as collagen and fibronectin, which often leads to the assembly of dense ECM that is rich in collagen [96]. Newly synthesized collagen and fibronectin fibrils will align in the same direction as the applied force [97].
+</blockquote>
