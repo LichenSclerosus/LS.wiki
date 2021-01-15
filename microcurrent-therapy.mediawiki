@@ -3,41 +3,13 @@ Microcurrent therapy is a low electric current that increases "energy supply... 
 [[PDRN]] with microcurrent therapy was even more effective than PDRN alone for treating torn rotator cuffs.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^] 
 
 <blockquote>
-Previous studies have demonstrated
-272 that low-intensity electrotherapy improves the healing of dam273 aged tendons and ligaments [16–20]. When an intensity of 100–
-274 500 mA was applied for treating muscle damage, the healing
-275 processes, including amino acid transport, triphosphate genera276 tion, and protein synthesis, were increased by 30% to 40% above the
-277 control level; however,these bio-stimulatory effects were reversed
-278 when the intensity exceeded 1000 mA [16] Dunn [20] demon279 strated the growth of fibroblasts in the collagen matrix in an
-280 experimental skin wound in guinea pig by using electric currents
-281 from 20 to 100 mA, with the maximum fibroblast-growth response
-282 observed near the cathode, although different MIC machines were
-283 used. A recent study compared the effectiveness of MIC with two
-<br><br>
-different electric current intensities (50 vs. 500 mA) and suggested 284
-that a peak current intensity of 50 mA was more effective than 285
-500 mA in reducing symptoms and promoting tendon normaliza- 286
-tion in chronic tennis elbow [12]. These current intensities are 287
-within the range found optimal for adenosine triphosphate 288
-generation. The results of our study agree with these previous 289
-findings, suggesting that low-amperage currents promote tissue 290
-regeneration. 291
-Moreover, other studies [21,22] demonstrated that low 292
-frequencies were more efficient in promoting the repair of 293
-connective tissues because they act by altering the membrane 294
-potentials of the cell. We found that electrical stimulation with 295
-MIC (intensity 25 mA, frequency 8 Hz) for 60 min/day for 4 weeks 296
-could reduce the size of a rotator cuff tear (G1-SAL group: 45%; G2- 297
-PDRN + Sham MIC: 30%) in an FTRCTT rabbit model. We chose to 298
-apply the MIC for 4 weeks because our previous clinical experience 299
-showed that this duration was well tolerated by patients. In 300
-addition, another study demonstrated that a peak current intensity 301
-of 50 mA for more than 3 weeks was needed to reduce symptoms 302
-and promote tendon normalization in chronic tennis elbow 303
-[12]. Although longer treatment times have been associated with 304
-greater success in trials of MIC with other tissue types [12], we did 305
-not assess the effects of treatment time on the outcome. As 306
-expected, we observed no adverse effects or untoward events 307
-because MIC works at the microampere level and mimics the 308
-electrical intensity found in living tissues [21,23].
+Previous studies have demonstrated that low-intensity electrotherapy improves the healing of dam273 aged tendons and ligaments [16–20]. When an intensity of 100– 500 mA was applied for treating muscle damage, the healing processes, including amino acid transport, triphosphate genera276 tion, and protein synthesis, were increased by 30% to 40% above the control level; however,these bio-stimulatory effects were reversed when the intensity exceeded 1000 mA [16] Dunn [20] demon279 strated the growth of fibroblasts in the collagen matrix in an experimental skin wound in guinea pig by using electric currents from 20 to 100 mA, with the maximum fibroblast-growth response observed near the cathode, although different MIC machines were used. A recent study compared the effectiveness of MIC with two different electric current intensities (50 vs. 500 mA) and suggested that a peak current intensity of 50 mA was more effective than 500 mA in reducing symptoms and promoting tendon normaliza- tion in chronic tennis elbow [12]. 
+
+<br><br> These current intensities are within the range found optimal for adenosine triphosphate generation. The results of our study agree with these previous findings, suggesting that low-amperage currents promote tissue regeneration.
+
+<br><br> Moreover, other studies [21,22] demonstrated that low frequencies were more efficient in promoting the repair of connective tissues because they act by altering the membrane potentials of the cell. 
+
+<br><br> We found that electrical stimulation with MIC (intensity 25 mA, frequency 8 Hz) for 60 min/day for 4 weeks could reduce the size of a rotator cuff tear (G1-SAL group: 45%; G2- PDRN + Sham MIC: 30%) in an FTRCTT rabbit model. We chose to apply the MIC for 4 weeks because our previous clinical experience showed that this duration was well tolerated by patients. In addition, another study demonstrated that a peak current intensity of 50 mA for more than 3 weeks was needed to reduce symptoms and promote tendon normalization in chronic tennis elbow [12]. Although longer treatment times have been associated with greater success in trials of MIC with other tissue types [12], we did not assess the effects of treatment time on the outcome. 
+
+<br><br> As expected, we observed no adverse effects or untoward events because MIC works at the microampere level and mimics the electrical intensity found in living tissues [21,23].
 </blockquote>
