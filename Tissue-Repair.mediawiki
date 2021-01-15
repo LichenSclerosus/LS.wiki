@@ -3,13 +3,15 @@
 1. Topicals
 #[[PDRN]]
 #[[Scar Zone]]
+#"Virgin coconut oil has been shown to aid in wound healing by actively promoting the synthesis of ECM components such as collagen, elastic fibres, and glycosaminoglycans."[https://www.karger.com/Article/Fulltext/447017 ^]
+#[[Manuka Honey|honey]]
+#Aloe vera: aids "in wound healing as they possess angiogenic and neovascularization properties, stimulate the formation of granulation tissue, and enhance reepithelialization."[https://www.karger.com/Article/Fulltext/447017 ^]
 #See [[skin repair]].
 2. Strong clinical treatments
 #[[Collagen injection]]
 #[[Photodynamic therapy]]
 #[[PRP]] & [[Stem cell therapy]]
 3. Possibly effective topicals
-#[[Manuka Honey]]
 #[[Intensive Antifungal]])
 #[[Lisepten]]
 #[[Ozonated Oil]]
