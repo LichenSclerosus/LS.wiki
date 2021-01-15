@@ -13,7 +13,7 @@ Previous studies have demonstrated
 281 from 20 to 100 mA, with the maximum fibroblast-growth response
 282 observed near the cathode, although different MIC machines were
 283 used. A recent study compared the effectiveness of MIC with two
-
+<br><br>
 different electric current intensities (50 vs. 500 mA) and suggested 284
 that a peak current intensity of 50 mA was more effective than 285
 500 mA in reducing symptoms and promoting tendon normaliza- 286
