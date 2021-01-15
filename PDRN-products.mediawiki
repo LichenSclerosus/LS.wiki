@@ -57,7 +57,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/
 ####[https://www.healthline.com/health/butylene-glycol Butylene Glycol]: a base that moisturizes.
 ####[https://pubmed.ncbi.nlm.nih.gov/?term=Sigesbeckia+Orientalis&sort=date Sigesbeckia Orientalis] (St. Paul's Wort): anti-inflammatory.
 ####[https://pubmed.ncbi.nlm.nih.gov/?term=Rabdosia+Rubescens&sort=date Rabdosia Rubescens] (Isodon): antioxidant[https://pubmed.ncbi.nlm.nih.gov/33385513/ ^], anti-cancer[https://pubmed.ncbi.nlm.nih.gov/33390776/ ^], anti-inflammatory[https://pubmed.ncbi.nlm.nih.gov/33281541/ ^]
+----
 ==PDRN injections==
+"The skin along the nose was first cleansed with 70% ethanol, after which PDRN was injected... at 3 points at a total amount of 0.3 mL using a 31-gauge, 1-mL insulin syringe."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5811300/ ^]
 
 Injection dosages:
 <blockquote>
