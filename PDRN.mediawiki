@@ -22,7 +22,7 @@ Further research: [[PDRN products]].
 ==Research==
 ===Treatment schedule===
 #"Apply 3 times a day and massage to promote absorption."[https://www.farmacosmo.com/health-pharmacy/turnover-30-ml-dermatological-cream-with-nucleotides-102875/#/dfclassic/query=Makeskin%20&exclude%5Bcategories%5D%5B0%5D=Opzioni%20Pagamento&query_name=match_and ^] - Mastelli, the primary maker of PDRN. 
-#This study injected PDRN once daily for 12 days.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^]
+#This study injected PDRN once daily for 12 days.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^] This case in non-healing wounds showed dramatic improvement from PDRN injections 3 days apart.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129705/ ^]
 ===Dosage===
 "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
 ===PDRN inhibits scar-formation===
