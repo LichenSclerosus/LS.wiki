@@ -16,7 +16,8 @@ HuffPo: [https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c65
 #[https://www.amazon.com/REJURAN-HEALER-HYDRO-Hydration-Refreshing/dp/B08CR9QJC7/ref=sr_1_3?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-3 Turnover] - 0.2% PDRN. Apparently rebranded as a Beauty brand, Rejuran, for the international market.
 #[https://www.amazon.com/REJURAN-TURNOVER-CREAM-barrier-clean/dp/B08BZDCNK7/ref=sr_1_2?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-2 Another]
 #[https://www.amazon.com/REJURAN-Turnover-Ampoule-10ml3ea-Anti-aging/dp/B089LYVX9Q/ref=sr_1_1?dchild=1&keywords=Rejuran&qid=1610660737&sr=8-1 0.5%]
-#:Ingredients: Blackberry leaf extract (improves skin anti-aging, collagen, elastin, wound-healing, and anti-inflammatory)[https://pubmed.ncbi.nlm.nih.gov/32957870/ ^][https://pubmed.ncbi.nlm.nih.gov/32969076/ ^][https://pubmed.ncbi.nlm.nih.gov/31108769/ ^][https://pubmed.ncbi.nlm.nih.gov/20368951/ ^][https://web.archive.org/web/20201125143657/https://www.skininc.com/skinscience/ingredients/10604742.html ^][https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2494.2007.00389_5.x ^]
+#:Ingredients: Blackberry leaf extract (improves skin anti-aging, collagen, elastin, wound-healing, and anti-inflammatory)[https://pubmed.ncbi.nlm.nih.gov/32957870/ ^][https://pubmed.ncbi.nlm.nih.gov/32969076/ ^][https://pubmed.ncbi.nlm.nih.gov/31108769/ ^][https://pubmed.ncbi.nlm.nih.gov/20368951/ ^][https://web.archive.org/web/20201125143657/https://www.skininc.com/skinscience/ingredients/10604742.html ^][https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2494.2007.00389_5.x ^], sodium hyaluronate ([[hyaluronic acid]]).
+
 Further research: [[PDRN products]].
 ----
 ==Research==
