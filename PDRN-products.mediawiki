@@ -6,6 +6,8 @@ Many studies use an injection, Placentex Integro, produced by the Italian medica
 Mastelli's PDRN cream Turnover has been referenced as potentially just as effective. "We are considering the possibility that PDRN cream could be used with the same results [as] intra-dermal or submucosal injection."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20-%20response%20agreeing%20with%20Zucchi%20et%20al%202016%20-%20(2017).pdf ^] ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/#jocd13710-bib-0009 Case report].) "PDRN has shown a good pharmacokinetic and chemical profile that anticipates the feasibility of a topical formulation. Preliminary results from our laboratory (data on file) suggest that a PDRN gel formulation is bioequivalent to systemic PDRN and exerts the same protective effect in the imiquimod model of psoriasis"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^] (which has similarities with Lichen Sclerosus).
 
 One study created a PDRN hydrogel, "Alg-PDRN", and found it to be effective (but it's not available commercially).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^]
+
+See also: [[PDRN injections]].
 ==1. Makeskin for scars==
 #Makeskin: [https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ Regenerative Cream For Scars] 
 ##"Favors the restoration of elasticity and softness of the scar tissue and the recovery of skin function."
@@ -58,14 +60,3 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/
 ####[https://pubmed.ncbi.nlm.nih.gov/?term=Sigesbeckia+Orientalis&sort=date Sigesbeckia Orientalis] (St. Paul's Wort): anti-inflammatory.
 ####[https://pubmed.ncbi.nlm.nih.gov/?term=Rabdosia+Rubescens&sort=date Rabdosia Rubescens] (Isodon): antioxidant[https://pubmed.ncbi.nlm.nih.gov/33385513/ ^], anti-cancer[https://pubmed.ncbi.nlm.nih.gov/33390776/ ^], anti-inflammatory[https://pubmed.ncbi.nlm.nih.gov/33281541/ ^]
 ----
-==PDRN injections==
-"The skin along the nose was first cleansed with 70% ethanol, after which PDRN was injected... at 3 points at a total amount of 0.3 mL using a 31-gauge, 1-mL insulin syringe."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5811300/ ^]<br>
-
-Injection dosages:
-<blockquote>
-"The optimal dose of PDRN required for regenerating the rotator cuff has not yet been established. A half-vial of PDRN (1.5 mL) has been injected weekly for 3 weeks for treating plantar fasciitis [4], whereas 5.625 mg in 3 mL of PDRN has been injected at weekly intervals for 3 weeks to treat chronic rotator cuff tendinopathy [3]. We used four 0.2-mL weekly injections (total of 0.8 mL) of PDRN in the present study because the weight of a 342
-rabbit is approximately 5% that of a typical human adult."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
-</blockquote>
-
-Injection schedules:<br>
-This study injected PDRN once daily for 12 days.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^] This case in non-healing wounds showed dramatic improvement from PDRN injections 3 days apart.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129705/ ^]
