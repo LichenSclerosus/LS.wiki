@@ -1,0 +1,3 @@
+Retinol molecules penetrate into the middle layer of skin, where they decrease free radicals and production of elastin and collagen. "This creates a “plumping” effect that reduces the appearance of fine lines, wrinkles, and enlarged pores. At the same time, retinol has an exfoliating effect on the skin’s surface that can further improve texture and tone [and] scarring."[https://www.healthline.com/health/beauty-skin-care/how-does-retinol-work ^]
+
+See also: [[tissue repair]].
