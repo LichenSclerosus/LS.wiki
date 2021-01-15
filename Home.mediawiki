@@ -12,6 +12,7 @@
 #Don't put corticosteroids like [[Clob]] on open wounds, as they [[Clob#Impede Tissue Repair|impede tissue repair]].
 
 <b>3. Heal:</b>
+#[[PDRN]]
 #[[Scar Zone]]
 #[[Collagen injection]] and [[Photodynamic-therapy]] have been found in studies in recent years to cure LS.
 #[[PRP]] or [[Stem cell therapy]] are often very effective, but are $500 or more. (Multiple treatments might be needed, and not all patients respond.)
