@@ -1,8 +1,8 @@
 
 ===List of treatments that are believed to improve Tissue Repair===
 1. Strong clinical treatments
-#[[Photodynamic therapy]]
 #[[Collagen injection]]
+#[[Photodynamic therapy]]
 #[[PRP]] & [[Stem cell therapy]]
 2. Topicals
 #[[PDRN]]
