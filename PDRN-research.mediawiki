@@ -16,7 +16,14 @@ PDRN with [[microcurrent therapy]] was even more effective than PDRN alone for t
 
 <br>
 ----
+==Cream vs Injection==
+"Preliminary results from our laboratory (data on file) suggest that a PDRN gel formulation is bioequivalent to systemic PDRN and exerts the same protective effect in the imiquimod model of psoriasis"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^] (which has similarities with Lichen Sclerosus). One study created a PDRN hydrogel, "Alg-PDRN", and found it to be effective (but it's not available commercially).[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^]
+
+<br>
+----
 ==PDRN injections==
+Many studies use an injection, Placentex Integro, produced by the Italian medical company, Mastelli.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf ^][https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^][https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
+
 "The skin along the nose was first cleansed with 70% ethanol, after which PDRN was injected... at 3 points at a total amount of 0.3 mL using a 31-gauge, 1-mL insulin syringe."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5811300/ ^]<br>
 
 PDRN injections for LS in males:[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf ^]
