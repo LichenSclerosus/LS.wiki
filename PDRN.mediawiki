@@ -1,7 +1,23 @@
 PDRN (<b>P</b>oly<b>D</b>eoxy<b>R</b>ibo<b>N</b>ucleotide) is a regenerative medicine Salmon sperm DNA molecule extract that has been found in many studies to improve cellular repair, blood micro-circulation, anti-inflammation, collagen production and scar repair,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037727/ ^] and wound-closure.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
 
-For LS, a study found PDRN produced excellent results in 80% of patients.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf ^] "PDRN acts on the tissue damaged by LS modifying its structure: prolonged therapy with this drug improves in time the trophism &#0091;cell nourishment and growth&#0091; and the elasticity of the skin and of the genital mucous membranes, reducing the scleroatrophic component." Another study found PDRN used alongside [[clob]] was far more effective than clob alone, improving normal pigmentation on the glans, and elasticity of the foreskin.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3893745/ ^] "We believe that treatment of lichen sclerosus with PDRN can be an intriguing alternative to steroids."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20-%20response%20agreeing%20with%20Zucchi%20et%20al%202016%20-%20(2017).pdf ^]
+==PDRN for LS==
+For LS, a study found PDRN produced excellent results in 80% of patients.([https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf Zucchi, 2016])
+<blockquote>
+This drug improves the trophism of the dermal tissues by means of 4 actions:
 
+#An increase in the number of fibroblasts (35%) and in the production of all the components of the der-mal matrix (30%): collagenous and non-collagenous proteins, hyaluronic acid, elastin, fibronectin, and so on.
+#Activation of the salvage pathways of the nucleic acids... synthesizing new DNA.
+#In addition to the tissue regeneration activity, PDRN occupies an important role in the inflammatory mechanism, reducing the release of cytokines...
+#It increases the production and presence in the skin of vascular endothelial growth factor: this is reflected in an increase of local vascularisation, with a consequent increase of the circulation flow rate and of district tissue oxygenation.
+
+PDRN acts on the tissue damaged by LS modifying its structure: prolonged therapy with this drug improves in time the trophism &#0091;cell nourishment and growth&#0093; and the elasticity of the skin and of the genital mucous membranes, reducing the scleroatrophic component... 
+</blockquote>
+"We believe that treatment of lichen sclerosus with PDRN can be an intriguing alternative to steroids."([https://github.com/LichenSclerosus/LS/blob/main/PDRN%20-%20response%20agreeing%20with%20Zucchi%20et%20al%202016%20-%20(2017).pdf Arena, 2017])
+
+Another study found PDRN used alongside [[clob]] was far more effective than clob alone, improving normal pigmentation on the glans, and elasticity of the foreskin.([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3893745/ Laino, 2013])
+
+----
+==Other conditions==
 PDRN is also used to help repair serious wounds.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^][https://pubmed.ncbi.nlm.nih.gov/31114951/ ^] Example: when re-attaching a patient's severed ear, PDRN was used to increase the chances the reattached ear didn't die.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^]
 
 HuffPo: [https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c6591cbe4b0233af972b341 PDRN is increasingly popular in anti-aging skin care], (2019), and at anti-aging clinics.[https://www.drrachelho.com/blog/rejuran-healer-pdrn-singapore/ ^]
