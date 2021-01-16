@@ -6,7 +6,9 @@ Fungi infections can develop resistances to anti-fungal treatments if the treatm
 <blockquote>There is an urgent need for new effective antifungal agents suitable for the treatment of superficial skin infections, since acquired resistance of fungi to currently available agents is increasing. ([https://www.nature.com/articles/s41598-019-54679-w Study].)</blockquote>
 
 Some emerging strains of Candida are multi-drug-resistant.[https://www.sciencedirect.com/science/article/abs/pii/S1931312820306648 ^]
-█████████████████████████████████████████████████████████████
+
+<br>
+----
 ==Patient case==
 <b>Candida cleanse:</b>
 This patient [https://groups.io/g/LichenSclerosis/topic/58384144#151707 reports] her LS disappeared from a Candida cleanse.
