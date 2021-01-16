@@ -1,4 +1,4 @@
-PDRN (<b>P</b>oly<b>D</b>eoxy<b>R</b>ibo<b>N</b>ucleotide) is a regenerative medicine Salmon sperm DNA molecule extract that has been found in many studies to improve cellular repair, blood micro-circulation, anti-inflammation, collagen production and scar repair,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037727/ ^] and wound-closure.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
+PDRN (<b>P</b>oly<b>D</b>eoxy<b>R</b>ibo<b>N</b>ucleotide) is a regenerative medicine Salmon sperm DNA molecule extract that has been found in many studies to improve cellular repair, blood micro-circulation, anti-inflammation, collagen production[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^] and scar repair,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^] and wound-closure.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
 
 ==PDRN for LS==
 For LS, a study found PDRN produced excellent results in 80% of patients.([https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf Zucchi, 2016])
@@ -20,7 +20,9 @@ Another study found PDRN used alongside [[clob]] was far more effective than clo
 ==Other conditions==
 PDRN is also used to help repair serious wounds.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^][https://pubmed.ncbi.nlm.nih.gov/31114951/ ^] Example: when re-attaching a patient's severed ear, PDRN was used to increase the chances the reattached ear didn't die.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^]
 
-HuffPo: [https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c6591cbe4b0233af972b341 PDRN is increasingly popular in anti-aging skin care], (2019), and at anti-aging clinics.[https://www.drrachelho.com/blog/rejuran-healer-pdrn-singapore/ ^]
+"Widely used for regenerative therapy..."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440291/ ^] "Results confirmed the marked anti-inflammatory potential of this biologic compound."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^]
+
+PDRN has also been used on the scalp to reduce hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^] HuffPo: PDRN is increasingly popular in anti-aging skin care ([[https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c6591cbe4b0233af972b341 2019]), and at anti-aging clinics.[https://www.drrachelho.com/blog/rejuran-healer-pdrn-singapore/ ^]
 
 ----<br>
 ==Topicals==
@@ -41,22 +43,20 @@ Ingredients:
 ----
 ==Usage==
 "Apply twice a day to the affected area with a light massage."[https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ ^] (Thick application of the cream isn't necessarily better: "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^])
-----
+
+<br><br>
+██████████████████████████████████████████████████████████
 ==Research==
-PDRN has also been used on the scalp to reduce hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^]
-
-"Widely used for regenerative therapy... PDRN repairs and regenerates cellular damage by interacting with A2 purinergic receptor and stimulating the production of vascular endothelial growth factors."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440291/ ^] "Results confirmed the marked anti-inflammatory potential of this biologic compound."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^]
-
 ===PDRN inhibits scar-formation===
 "The anti-inflammatory and collagen synthesis effects of PDRN resulted in faster wound healing and decreased scar formation."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^] "Polynucleotides (PDRN), in the final wound repair phase, inhibit the progression of fibroblastic proliferation, thus limiting the possibility of hypertrophic and keloid scar formation."[https://translate.google.com/translate?hl=en&sl=it&tl=en&u=https%3A%2F%2Fwww.makeskin-mastelli.com%2Fit%2Ftrattamento-topico-cicatrici%2F&sandbox=1 ^]
 ===PDRN with other treatments===
-"The patient was treated with an additional topical nighttime treatment cream based on PDRN, [[hyaluronic acid]], Allium cepa (onion to prevent scar tissue) extract, and vitamin E, plus a daily treatment with a cream containing PDRN, and a nutraceutical systemic treatment with 25 mg/cps of oral PDRN and 5 mg/cps of Q10-coenzyme (1 cps/d)."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
+To heal a serious wound, this case report used PDRN topically, injected, and orally supplemented.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
 
 Wounds treated with PDRN with [[hyaluronic acid]] healed much better than hyaluronic acid alone.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
 
 PDRN with [[microcurrent therapy]] was even more effective than PDRN alone for treating torn rotator cuffs.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
 
 <br><br>
-█████████████████████████████████████████████████████████████
+██████████████████████████████████████████████████████████
 ==Further research==
 (PDRN is also referred to as: nucleotides, polynucleotides, sodium DNA, and HP DNA.) 
