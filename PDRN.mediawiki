@@ -38,10 +38,10 @@ Ingredients:
 #:Ingredients: 1% [[hyaluronic acid]], 10% Allium cepa extract (onion to prevent scar tissue), and 1% [[vitamins|vitamin E]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
 #[https://www.farmacosmo.com/health-pharmacy/turnover-30-ml-dermatological-cream-with-nucleotides-102875/#/dfclassic/query=Makeskin%20&exclude%5Bcategories%5D%5B0%5D=Opzioni%20Pagamento&query_name=match_and Turnover: - ($12.80.)] - 0.2% PDRN. (milder version).
 
-----<br>
+----
 ==Usage==
-"Apply twice a day to the affected area with a light massage."[https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ ^] Only a thin application of cream is necessary: "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
-----<br>
+"Apply twice a day to the affected area with a light massage."[https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ ^] (Thick application of the cream isn't necessarily better: "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^])
+----
 ==Research==
 PDRN has also been used on the scalp to reduce hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^]
 
