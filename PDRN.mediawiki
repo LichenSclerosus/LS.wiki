@@ -16,12 +16,13 @@ PDRN acts on the tissue damaged by LS modifying its structure: prolonged therapy
 
 Another study found PDRN used alongside [[clob]] was far more effective than clob alone, improving normal pigmentation on the glans, and elasticity of the foreskin.([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3893745/ Laino, 2013])
 
-----<br><br>
+----<br>
 ==Other conditions==
 PDRN is also used to help repair serious wounds.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^][https://pubmed.ncbi.nlm.nih.gov/31114951/ ^] Example: when re-attaching a patient's severed ear, PDRN was used to increase the chances the reattached ear didn't die.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^]
 
 HuffPo: [https://www.huffpost.com/entry/salmon-sperm-anti-aging-skin-care_l_5c6591cbe4b0233af972b341 PDRN is increasingly popular in anti-aging skin care], (2019), and at anti-aging clinics.[https://www.drrachelho.com/blog/rejuran-healer-pdrn-singapore/ ^]
-----<br><br>
+
+----<br>
 ==Topicals==
 1. Rejuran: Healer Turnover, 0.5% PDRN. 
 <br>
@@ -37,20 +38,15 @@ Ingredients:
 #:Ingredients: 1% [[hyaluronic acid]], 10% Allium cepa extract (onion to prevent scar tissue), and 1% [[vitamins|vitamin E]].[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^]
 #[https://www.farmacosmo.com/health-pharmacy/turnover-30-ml-dermatological-cream-with-nucleotides-102875/#/dfclassic/query=Makeskin%20&exclude%5Bcategories%5D%5B0%5D=Opzioni%20Pagamento&query_name=match_and Turnover: - ($12.80.)] - 0.2% PDRN. (milder version).
 
-
-<br><br>
-----
+----<br>
 ==Usage==
-"Apply twice a day to the affected area with a light massage."[https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ ^]
-
-
-----<br><br>
+"Apply twice a day to the affected area with a light massage."[https://www.farmacosmo.com/health-pharmacy/makeskin-3-tubes-of-regenerative-cream-for-scars-10ml-104267/ ^] Only a thin application of cream is necessary: "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
+----<br>
 ==Research==
 PDRN has also been used on the scalp to reduce hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^]
 
 "Widely used for regenerative therapy... PDRN repairs and regenerates cellular damage by interacting with A2 purinergic receptor and stimulating the production of vascular endothelial growth factors."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440291/ ^] "Results confirmed the marked anti-inflammatory potential of this biologic compound."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^]
-===Dosage===
-Only a small dose is needed: "The regenerative effect of PDRN is not dose-dependent and increasing the volume of PDRN would not likely result in better therapeutic effects."[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20microcurrent%20was%20more%20effective%20than%20PDRN%20alone%20for%20healing%20rotator%20cuffs%20-%20(2019).pdf ^]
+
 ===PDRN inhibits scar-formation===
 "The anti-inflammatory and collagen synthesis effects of PDRN resulted in faster wound healing and decreased scar formation."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^] "Polynucleotides (PDRN), in the final wound repair phase, inhibit the progression of fibroblastic proliferation, thus limiting the possibility of hypertrophic and keloid scar formation."[https://translate.google.com/translate?hl=en&sl=it&tl=en&u=https%3A%2F%2Fwww.makeskin-mastelli.com%2Fit%2Ftrattamento-topico-cicatrici%2F&sandbox=1 ^]
 ===PDRN with other treatments===
