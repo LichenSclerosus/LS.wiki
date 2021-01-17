@@ -18,7 +18,7 @@ Another study found PDRN used alongside [[clob]] was far more effective than clo
 
 ----<br>
 ==Other conditions==
-PDRN is also used to help repair serious wounds.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^][https://pubmed.ncbi.nlm.nih.gov/31114951/ ^] Example: when re-attaching a patient's severed ear, PDRN was used to increase the chances the reattached ear didn't die.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^]
+PDRN is also used to help repair serious wounds.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^][https://pubmed.ncbi.nlm.nih.gov/31114951/ ^] Example: when re-attaching a patient's severed ear, PDRN was used alongside [[PRP]] to increase the chances the reattached ear didn't die.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801785/ ^]
 
 "Widely used for regenerative therapy..."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440291/ ^] "Blunts the immune-mediated inflammatory cascade in psoriasis&#0091;which has some overlap with LS&#0093;... PDRN restored a normal skin architecture."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^] "The anti-inflammatory and collagen synthesis effects of PDRN resulted in faster wound healing and decreased scar formation."[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^]
 
@@ -31,8 +31,8 @@ PDRN has also been used on the scalp to reduce hair loss.[https://github.com/Lic
 Amazon: [https://amzn.to/3ig5Mv3 1 for $22] or [https://amzn.to/39DF4sz 3 for $45].
 <br>
 #Active ingredients:
-#:Blackberry leaf extract (improves collagen, elastin, wound-healing, antioxidants, and inflammation),[https://pubmed.ncbi.nlm.nih.gov/32957870/ ^][https://pubmed.ncbi.nlm.nih.gov/32969076/ ^][https://pubmed.ncbi.nlm.nih.gov/31108769/ ^][https://pubmed.ncbi.nlm.nih.gov/20368951/ ^][https://web.archive.org/web/20201125143657/https://www.skininc.com/skinscience/ingredients/10604742.html ^][https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2494.2007.00389_5.x ^] Licorice[https://skinkraft.com/blogs/articles/licorice-root-for-your-skin ^]
-#:Calendula[https://www.healthline.com/health/calendula-oil ^], Aloe[https://pubmed.ncbi.nlm.nih.gov/30666070/ ^], Blueberry, Mulberry, Arbutine[https://www.byrdie.com/arbutin-serum ^], Hydrolyzed DNA, Sodium Hyaluronate ([[hyaluronic acid]]), Adenosine, Tocopheryl Acetate (vitamin E), Niacinamide, Bisabolol.
+#:Blackberry leaf extract (improves collagen, elastin, wound-healing, antioxidants, and inflammation),[https://pubmed.ncbi.nlm.nih.gov/32957870/ ^][https://pubmed.ncbi.nlm.nih.gov/32969076/ ^][https://pubmed.ncbi.nlm.nih.gov/31108769/ ^][https://pubmed.ncbi.nlm.nih.gov/20368951/ ^][https://web.archive.org/web/20201125143657/https://www.skininc.com/skinscience/ingredients/10604742.html ^][https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2494.2007.00389_5.x ^]
+#:Licorice,[https://skinkraft.com/blogs/articles/licorice-root-for-your-skin ^] Calendula[https://www.healthline.com/health/calendula-oil ^], Aloe[https://pubmed.ncbi.nlm.nih.gov/30666070/ ^], Blueberry, Mulberry, Arbutine[https://www.byrdie.com/arbutin-serum ^], Hydrolyzed DNA, Sodium Hyaluronate ([[hyaluronic acid]]), Adenosine, Tocopheryl Acetate (vitamin E), Niacinamide, Bisabolol.
 #Cream ingredients:  Butylene Glycol, Glycerin, Polysorbate 20. Carbomer, Xanthan Gum, PEG-6, Hexylene Glycol.
 #Preservatives: Phenoxyethanol (preservative), Caprylyl Glycol, Ethylhexylglycerin, Benzyl Alcohol.
 
