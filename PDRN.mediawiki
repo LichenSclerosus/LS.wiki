@@ -1,4 +1,4 @@
-PDRN (<b>P</b>oly<b>D</b>eoxy<b>R</b>ibo<b>N</b>ucleotide) is a regenerative medicine Salmon sperm DNA molecule extract that has been found in many studies to improve cellular repair, blood micro-circulation, anti-inflammation, collagen production,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^] scar repair,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^] and wound-closure.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
+PDRN (<b>P</b>oly<b>D</b>eoxy<b>R</b>ibo<b>N</b>ucleotide) is a regenerative medicine Salmon sperm DNA molecule extract that has been found in many studies to improve cellular repair, anti-inflammation, blood micro-circulation, collagen production,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7693169/ ^] scar repair,[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578088/ ^] and wound-closure.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5405115/ ^]
 
 ==PDRN for LS==
 For LS, a study found PDRN produced excellent results in 80% of patients.([https://github.com/LichenSclerosus/LS/blob/main/PDRN%20for%20BXO%20-%2021%20patients%20-%20(2016).pdf Zucchi, 2016])
