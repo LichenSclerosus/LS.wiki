@@ -20,7 +20,9 @@ To heal a non-healing amputation wound, this case report used PDRN in 3 forms: t
 
 "Preliminary results from our laboratory (data on file) suggest that a PDRN gel formulation is bioequivalent to systemic PDRN and exerts the same protective effect in the imiquimod model of psoriasis"[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072802/ ^] (which has similarities with LS). 
 
-One study created a PDRN hydrogel, "Alg-PDRN", and found it to be significantly more effective than injected PDRN.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^] "It can be concluded that the wound-healing process further progressed for the group treated with Alg-PDRN owing to the effect of the continuously released PDRN." They found higher quality tissue repair, with the regenerated collagen density 18% for PDRN injection, and 37% for the PDRN topical.
+One study created a PDRN hydrogel, "Alg-PDRN", and found it to be significantly more effective than injected PDRN.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546631/ ^] "It can be concluded that the wound-healing process further progressed for the group treated with Alg-PDRN owing to the effect of the continuously released PDRN." They found higher quality tissue repair, with the regenerated collagen density 18% for PDRN injection, and 37% for the PDRN topical. The remaining wound area at day 14 was half the size: 37% in the PDRN-injected group, and 18% in the Alg-PDRN-treated group. 
+
+(The authors note that some of the superior outcomes are likely due to the beneficial effects of topicals themselves on wound-healing, which are absent from injection treatments: "The dramatic effectiveness of the continuously released PDRN was masked by the effectiveness of the Alg hydrogel itself as Alg (alginate) is well known for its ability to promote re-epithelialization.")
 
 <br>
 ----
