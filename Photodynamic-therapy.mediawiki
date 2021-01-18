@@ -20,9 +20,9 @@ A [https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%20meta-re
 #<b>Photosensitizer gel:</b>
 #:5% 5-ALA  - <i>(5-aminolevulinic acid)</i>
 #<b>Incubation period:</b>
-#:3 hrs  - <i>(skin covered with plastic film [https://pubmed.ncbi.nlm.nih.gov/29258952/ ^] after application of gel)</i>
+#:3 hrs  - <i>(skin covered with plastic film after application of gel[https://pubmed.ncbi.nlm.nih.gov/29258952/ ^])</i>
 #<b>Light:</b>
-##Red light: 630 nm  - <i>(nanometers, which measures the color of light (the wavelength))</i>
+##Red light: 630 nm  - <i>(nanometers: the wavelength of light)</i>
 ##Light intensity: 204 mW/cm2  - <i>(milliwatts per square centimeter)</i>
 ##Light dose: 120 J/cm2  - <i>(joules per square centimeter)</i>
 
