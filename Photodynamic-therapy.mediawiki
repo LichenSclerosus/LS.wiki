@@ -29,5 +29,5 @@ A [https://github.com/LichenSclerosus/LS/blob/main/PDT%20for%20VLS%20-%20meta-re
 <b>More details:</b> see [[Photodynamic therapy methods]].
 █████████████████████████████████████████████████████████████
 ==Latest research==
-PubMed searches (sorted by most recent):
+PubMed searches:
 #[https://pubmed.ncbi.nlm.nih.gov/?term=lichen+sclerosus+photodynamic&sort=date photodynamic + Lichen Sclerosus]
