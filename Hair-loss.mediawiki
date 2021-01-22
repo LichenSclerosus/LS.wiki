@@ -31,5 +31,6 @@ Other beneficial pathways:
 #[[PDRN]]
 #[[PRP]]
 #Botox[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5782443/ ^]
+#:(Pilot study: "Blood vessels in the scalp travel through the intramuscular plane... Relaxes the muscle, which reduces pressure on the musculocutaneous and perforating vasculature, thereby potentially increasing the blood supply and transcutaneous O2.)
 ==Anti-inflammatories==
 #[[PDRN]]
