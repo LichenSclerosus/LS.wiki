@@ -15,8 +15,8 @@ Other beneficial pathways:
 #[https://amzn.to/3sPTsXu Ketoconazole shampoo]:
 ##Found in studies to fight hair loss by decreasing fungus on the scalp and inflammation. 
 ##Apply once every 2–4 days.[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262531/ ^] Leave the shampoo on the scalp for 3–5 minutes before rinsing.
-#[[PDRN]]
-##Found in one study to improve hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^] Possible pathways: increases bloodflow and cellular repair, decreases inflammation. Unlike [[minoxodil]], has no side-effects.
+#[[PDRN]]:
+##Found in one study to improve hair loss.[https://github.com/LichenSclerosus/LS/blob/main/PDRN%20%2B%20PRP%20for%20Hair%20Loss%20-%20(Korea)%20-%20(2015).pdf ^] Possible pathways: increases bloodflow and cellular repair, decreases inflammation. Has no side-effects, unlike [[minoxodil]].
 
 <br><br>
 ----
