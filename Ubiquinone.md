@@ -1,0 +1,1 @@
+Ubiquinone (coenzyme Q10, CoQ10) is a skincare ingredient that is antioxidant, increases collagen and elastin,[https://pubmed.ncbi.nlm.nih.gov/22339577/ ^] and decreases wrinkles over 6 months.[https://labmuffin.com/what-is-coenzyme-q10-and-why-is-it-in-my-face-cream/ ^]
