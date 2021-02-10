@@ -22,11 +22,12 @@ Other beneficial pathways:
 
 <br><br>
 ----
-==DHT receptor blockers==
+==Local DHT receptor blockers==
 [[Spironolactone]], [[RU58841]], [[Clascoterone]]
 
 ==Systemic DHT blockers==
-[[Finasteride]], [[Dutasteride]].
+#[[Finasteride]]
+#[[Dutasteride]].
 
 ==Stimulators & Blood-flow increasers==
 #[[Minoxodil]]
