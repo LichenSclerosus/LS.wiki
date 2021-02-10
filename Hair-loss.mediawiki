@@ -23,7 +23,9 @@ Other beneficial pathways:
 <br><br>
 ----
 ==Local DHT receptor blockers==
-[[Spironolactone]], [[RU58841]], [[Clascoterone]]
+#[[RU58841]]
+#[[Clascoterone]]
+#[[Spironolactone]]
 
 ==Systemic DHT blockers==
 #[[Finasteride]]
