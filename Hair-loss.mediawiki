@@ -22,17 +22,17 @@ Other beneficial pathways:
 
 <br><br>
 ----
-==DHT inhibitors==
+==DHT receptor blockers==
 [[Spironolactone]], [[RU58841]], [[Clascoterone]]
 
-==Systemic DHT reducers==
+==Systemic DHT blockers==
 [[Finasteride]], [[Dutasteride]].
 
-==Blood flow increasers==
+==Stimulators & Blood-flow increasers==
 #[[Minoxodil]]
+#[[Laser cap]]
 #[[PDRN]]
+#[[Microneedling]]
 #[[PRP]]
 #Botox[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5782443/ ^]
 #:(Pilot study: "Blood vessels in the scalp travel through the intramuscular plane... Relaxes the muscle, which reduces pressure on the musculocutaneous and perforating vasculature, thereby potentially increasing the blood supply and transcutaneous O2.)
-==Anti-inflammatories==
-#[[PDRN]]
